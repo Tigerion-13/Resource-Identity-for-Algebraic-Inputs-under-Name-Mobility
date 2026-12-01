@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this repository."
+title: "Resource Identity for Algebraic Inputs under Name Mobility: An Isabelle/HOL Formalization"
+type: software
+authors:
+  - family-names: Sagi
+    given-names: Taiga
+    affiliation: "Graduate School of Informatics, Nagoya University, Japan"
+version: 1.0.0
+repository-code: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility"

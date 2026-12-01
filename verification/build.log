@@ -1,0 +1,304 @@
+Started at Tue Dec 1 21:15:29 GMT+9 2026 (polyml-5.9.2_x86_64_32-linux on tigerion13)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-linux"
+ML_HOME="/home/taiga3/Isabelle2026/contrib/polyml-5.9.2-6/x86_64_32-linux"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session HOL/HOL-Library (main timing)
+Session AFP/FinFun (AFP)
+Session HOL/HOL-Computational_Algebra (main timing)
+Session AFP/Nominal2 (AFP)
+Session Unsorted/Resource_Identity
+Cleaned Resource_Identity
+Running Resource_Identity ...
+Resource_Identity: theory HOL-Library.More_List
+Resource_Identity: theory HOL-Computational_Algebra.Factorial_Ring
+Resource_Identity: theory Resource_Identity.RI_Atoms
+Resource_Identity: theory Resource_Identity.RI_Dimensions
+Resource_Identity: theory Resource_Identity.RI_Atoms 100% (1.107s cumulated time)
+Resource_Identity: theory HOL-Library.More_List 100% (0.558s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Expr
+Resource_Identity: theory Resource_Identity.RI_Poly_Linear
+Resource_Identity: theory Resource_Identity.RI_Poly_Evaluation
+Resource_Identity: theory Resource_Identity.RI_Resource_Core
+Resource_Identity: theory Resource_Identity.RI_Dimensions 100% (0.269s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Expr 100% (1.658s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Linear 100% (0.174s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Evaluation 100% (0.050s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Input_Roles
+Resource_Identity: theory Resource_Identity.RI_Input_Mobility
+Resource_Identity: theory Resource_Identity.RI_Canonical_Resources
+Resource_Identity: theory Resource_Identity.RI_Resource_Core 100% (0.331s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Input_Roles 100% (0.304s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Input_Mobility 100% (0.207s cumulated time)
+Resource_Identity: theory HOL-Computational_Algebra.Euclidean_Algorithm
+Resource_Identity: theory HOL-Computational_Algebra.Factorial_Ring 100% (6.922s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Resource_Examples
+Resource_Identity: theory Resource_Identity.RI_Resource_Polynomial
+Resource_Identity: theory Resource_Identity.RI_Poly_Examples
+Resource_Identity: theory Resource_Identity.RI_Static_Typing
+Resource_Identity: theory Resource_Identity.RI_Canonical_Resources 100% (4.205s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Resource_Examples 100% (0.109s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Resource_Polynomial 100% (0.297s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Examples 100% (0.205s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Typed_Aggregation
+Resource_Identity: theory Resource_Identity.RI_RI2b_Examples
+Resource_Identity: theory Resource_Identity.RI_Static_Typing 100% (0.635s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Typed_Aggregation 100% (0.079s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI2b_Examples 100% (0.113s cumulated time)
+Resource_Identity: theory HOL-Computational_Algebra.Primes
+Resource_Identity: theory HOL-Computational_Algebra.Euclidean_Algorithm 100% (5.403s cumulated time)
+Resource_Identity: theory HOL-Computational_Algebra.Polynomial
+Resource_Identity: theory HOL-Computational_Algebra.Primes 100% (13.214s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Slices
+Resource_Identity: theory Resource_Identity.RI_Integer_Grid
+Resource_Identity: theory Resource_Identity.RI_Poly_Reflection
+Resource_Identity: theory HOL-Computational_Algebra.Polynomial 100% (12.893s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Poly_Slices 100% (0.489s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Integer_Grid 100% (0.139s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Value_Equality
+Resource_Identity: theory Resource_Identity.RI_Nominal_Static
+Resource_Identity: theory Resource_Identity.RI_RI2b2_Examples
+Resource_Identity: theory Resource_Identity.RI_Guard_Syntax
+Resource_Identity: theory Resource_Identity.RI_Guard_Semantics
+Resource_Identity: theory Resource_Identity.RI_Poly_Reflection 100% (0.179s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Value_Equality 100% (0.277s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI2b2_Examples 100% (0.219s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Nominal_Static 100% (0.205s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Guard_Syntax 100% (1.189s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI2c1_Examples
+Resource_Identity: theory Resource_Identity.RI_Context_Extension
+Resource_Identity: theory Resource_Identity.RI_Static_Equivariance
+Resource_Identity: theory Resource_Identity.RI_Guard_Transport
+Resource_Identity: theory Resource_Identity.RI_RI2c2_Examples
+Resource_Identity: theory Resource_Identity.RI_Process_Syntax
+Resource_Identity: theory Resource_Identity.RI_Guard_Semantics 100% (0.539s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI2c1_Examples 100% (0.170s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Context_Extension 100% (0.121s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Static_Equivariance 100% (0.110s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Guard_Transport 100% (0.115s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI2c2_Examples 100% (0.148s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Typing
+Resource_Identity: theory Resource_Identity.RI_Process_Scope
+Resource_Identity: theory Resource_Identity.RI_RI3a_Examples
+Resource_Identity: theory Resource_Identity.RI_Substitution_Maps
+Resource_Identity: theory Resource_Identity.RI_Process_Substitution
+Resource_Identity: theory Resource_Identity.RI_Process_Substitution_Typing
+Resource_Identity: theory Resource_Identity.RI_RI3b1_Examples
+Resource_Identity: theory Resource_Identity.RI_Substitution_Agreement
+Resource_Identity: theory Resource_Identity.RI_Process_Syntax 100% (3.458s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Typing 100% (0.158s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Scope 100% (0.242s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3a_Examples 100% (0.062s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Maps 100% (0.089s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Substitution 100% (0.358s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Substitution_Typing 100% (0.148s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3b1_Examples 100% (0.132s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Transport
+Resource_Identity: theory Resource_Identity.RI_Substitution_Refresh
+Resource_Identity: theory Resource_Identity.RI_Substitution_Alignment
+Resource_Identity: theory Resource_Identity.RI_Substitution_Inversion
+Resource_Identity: theory Resource_Identity.RI_Substitution_Functionality
+Resource_Identity: theory Resource_Identity.RI_RI3b2_Examples
+Resource_Identity: theory Resource_Identity.RI_Substitution_Composition_Maps
+Resource_Identity: theory Resource_Identity.RI_Substitution_Composition
+Resource_Identity: theory Resource_Identity.RI_Substitution_Permutation
+Resource_Identity: theory Resource_Identity.RI_Substitution_Context
+Resource_Identity: theory Resource_Identity.RI_Substitution_Function
+Resource_Identity: theory Resource_Identity.RI_Substitution_Agreement 100% (0.682s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Transport 100% (0.139s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Refresh 100% (0.150s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Alignment 100% (0.337s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Inversion 100% (0.497s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Functionality 100% (0.101s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3b2_Examples 100% (0.145s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Composition_Maps 100% (0.106s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Composition 100% (0.150s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Permutation 100% (0.257s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Substitution_Context 100% (0.074s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3b3_Examples
+Resource_Identity: theory Resource_Identity.RI_Static_Strengthening
+Resource_Identity: theory Resource_Identity.RI_Process_Strengthening
+Resource_Identity: theory Resource_Identity.RI_Value_Map_Equivalence
+Resource_Identity: theory Resource_Identity.RI_Structural_Congruence
+Resource_Identity: theory Resource_Identity.RI_SC_Transport
+Resource_Identity: theory Resource_Identity.RI_RI3c1_Examples
+Resource_Identity: theory Resource_Identity.RI_SC_Substitution_Inversion
+Resource_Identity: theory Resource_Identity.RI_SC_Substitution
+Resource_Identity: theory Resource_Identity.RI_RI3c2_Examples
+Resource_Identity: theory Resource_Identity.RI_SC_Name_Tests
+Resource_Identity: theory Resource_Identity.RI_SC_Strengthening
+Resource_Identity: theory Resource_Identity.RI_Value_Substitution_Congruence
+Resource_Identity: theory Resource_Identity.RI_Provider_Realization
+Resource_Identity: theory Resource_Identity.RI_Primitive_Reduction
+Resource_Identity: theory Resource_Identity.RI_Reduction
+Resource_Identity: theory Resource_Identity.RI_Substitution_Function 100% (0.082s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3b3_Examples 100% (0.179s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Static_Strengthening 100% (0.105s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Process_Strengthening 100% (0.104s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Structural_Congruence 100% (0.245s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_SC_Transport 100% (0.197s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3c1_Examples 100% (0.177s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_SC_Substitution_Inversion 100% (0.076s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_SC_Substitution 100% (0.226s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3c2_Examples 100% (0.186s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_SC_Name_Tests 100% (0.142s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_SC_Strengthening 100% (0.106s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Provider_Realization 100% (0.268s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Primitive_Reduction 100% (0.152s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Value_Map_Equivalence 100% (0.096s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Value_Substitution_Congruence 100% (0.275s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3c3_Examples
+Resource_Identity: theory Resource_Identity.RI_Provider_Order
+Resource_Identity: theory Resource_Identity.RI_Active_Context
+Resource_Identity: theory Resource_Identity.RI_Exact_Reduction
+Resource_Identity: theory Resource_Identity.RI_Reduction_Exposure
+Resource_Identity: theory Resource_Identity.RI_RI3d1_Examples
+Resource_Identity: theory Resource_Identity.RI_Resource_Equivariance
+Resource_Identity: theory Resource_Identity.RI_Reduction_Equivariance
+Resource_Identity: theory Resource_Identity.RI_Reduction_Weakening
+Resource_Identity: theory Resource_Identity.RI_Reduction 100% (0.094s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3c3_Examples 100% (0.321s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Provider_Order 100% (0.213s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Active_Context 100% (0.692s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Exact_Reduction 100% (0.098s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Reduction_Exposure 100% (0.133s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3d1_Examples 100% (0.181s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Resource_Equivariance 100% (0.080s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Reduction_Equivariance 100% (0.109s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Active_Equivariance
+Resource_Identity: theory Resource_Identity.RI_RI3d2_Examples
+Resource_Identity: theory Resource_Identity.RI_Process_Context
+Resource_Identity: theory Resource_Identity.RI_Reduction_Weakening 100% (1.187s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Active_Equivariance 100% (0.155s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3d2_Examples 100% (0.196s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Context_Equivariance
+Resource_Identity: theory Resource_Identity.RI_Barbs
+Resource_Identity: theory Resource_Identity.RI_Weak_Congruence
+Resource_Identity: theory Resource_Identity.RI_Weak_Equivalence_Laws
+Resource_Identity: theory Resource_Identity.RI_Process_Context 100% (1.540s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Context_Equivariance 100% (0.266s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Barbs 100% (0.121s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Weak_Congruence 100% (0.182s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Weak_Equivariance
+Resource_Identity: theory Resource_Identity.RI_Finite_Resource_Maps
+Resource_Identity: theory Resource_Identity.RI_RI3d3_Examples
+Resource_Identity: theory Resource_Identity.RI_Presentation_Tests
+Resource_Identity: theory Resource_Identity.RI_Quotient_Descent
+Resource_Identity: theory Resource_Identity.RI_Finite_Test_Separation
+Resource_Identity: theory Resource_Identity.RI_Presentation_Mobility
+Resource_Identity: theory Resource_Identity.RI_Integer_Test_Payload
+Resource_Identity: theory Resource_Identity.RI_RI4a1_Examples
+Resource_Identity: theory Resource_Identity.RI_Test_Provider_Partition
+Resource_Identity: theory Resource_Identity.RI_Test_Success_Guard
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Forward
+Resource_Identity: theory Resource_Identity.RI_Test_Matching_Recovery
+Resource_Identity: theory Resource_Identity.RI_RI4a2_Examples
+Resource_Identity: theory Resource_Identity.RI_Test_Surface
+Resource_Identity: theory Resource_Identity.RI_Weak_Equivalence_Laws 100% (0.898s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Weak_Equivariance 100% (0.171s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI3d3_Examples 100% (0.207s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Finite_Resource_Maps 100% (0.105s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Presentation_Tests 100% (0.126s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Finite_Test_Separation 100% (0.272s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Integer_Test_Payload 100% (0.103s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a1_Examples 100% (0.200s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Provider_Partition 100% (0.182s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Success_Guard 100% (0.138s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Forward 100% (0.154s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Matching_Recovery 100% (0.107s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a2_Examples 100% (0.160s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Quotient_Descent 100% (0.106s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Presentation_Mobility 100% (0.179s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Surface_SC
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Exposure
+Resource_Identity: theory Resource_Identity.RI_Test_Selected_Matching
+Resource_Identity: theory Resource_Identity.RI_Public_Input_Surface
+Resource_Identity: theory Resource_Identity.RI_Public_Input_SC
+Resource_Identity: theory Resource_Identity.RI_Exact_Test_Input
+Resource_Identity: theory Resource_Identity.RI_Actual_Test_Aggregate
+Resource_Identity: theory Resource_Identity.RI_RI4a4_Examples
+Resource_Identity: theory Resource_Identity.RI_Surface_Replacement
+Resource_Identity: theory Resource_Identity.RI_Live_Guard
+Resource_Identity: theory Resource_Identity.RI_Inert_Test_Suffix
+Resource_Identity: theory Resource_Identity.RI_Receiver_Suffix_Reflection
+Resource_Identity: theory Resource_Identity.RI_Test_Surface 100% (0.600s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Surface_SC 100% (0.107s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Exposure 100% (0.213s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Test_Selected_Matching 100% (0.106s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Public_Input_Surface 100% (0.370s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Public_Input_SC 100% (0.093s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Exact_Test_Input 100% (0.086s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Actual_Test_Aggregate 100% (0.132s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a4_Examples 100% (0.040s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Surface_Replacement 100% (0.080s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Live_Guard 100% (0.135s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Inert_Test_Suffix 100% (0.137s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a5_Examples
+Resource_Identity: theory Resource_Identity.RI_Bad_Input_Spine
+Resource_Identity: theory Resource_Identity.RI_Receiver_Class
+Resource_Identity: theory Resource_Identity.RI_Receiver_Pre_SC
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Adequacy
+Resource_Identity: theory Resource_Identity.RI_RI4a6_Examples
+Resource_Identity: theory Resource_Identity.RI_Fixed_Sync_Transport
+Resource_Identity: theory Resource_Identity.RI_RI4b1_Examples
+Resource_Identity: theory Resource_Identity.RI_Sync_Derivative_Congruence
+Resource_Identity: theory Resource_Identity.RI_RI4b2_Examples
+Resource_Identity: theory Resource_Identity.RI_Marked_Replacement
+Resource_Identity: theory Resource_Identity.RI_Marked_Substitution
+Resource_Identity: theory Resource_Identity.RI_Marked_SC_Local
+Resource_Identity: theory Resource_Identity.RI_Marked_Primitive_Transport
+Resource_Identity: theory Resource_Identity.RI_Marked_Strengthening
+Resource_Identity: theory Resource_Identity.RI_RI4b3_Examples
+Resource_Identity: theory Resource_Identity.RI_Marked_Inversion
+Resource_Identity: theory Resource_Identity.RI_Receiver_Suffix_Reflection 100% (0.132s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a5_Examples 100% (0.147s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Bad_Input_Spine 100% (0.170s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Receiver_Class 100% (0.122s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Receiver_Pre_SC 100% (0.202s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_One_Shot_Adequacy 100% (0.099s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4a6_Examples 100% (0.213s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Fixed_Sync_Transport 100% (0.208s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4b1_Examples 100% (0.225s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Sync_Derivative_Congruence 100% (0.236s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4b2_Examples 100% (0.054s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Replacement 100% (0.170s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Substitution 100% (0.173s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_SC_Local 100% (0.066s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Primitive_Transport 100% (0.138s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Strengthening 100% (0.155s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_SC_Transport
+Resource_Identity: theory Resource_Identity.RI_RI4b4_Examples
+Resource_Identity: theory Resource_Identity.RI_Marked_Primitive_Matching
+Resource_Identity: theory Resource_Identity.RI_Marked_Act_Alignment
+Resource_Identity: theory Resource_Identity.RI_Marked_Reduction_Matching
+Resource_Identity: theory Resource_Identity.RI_Marked_Replacement_Family
+Resource_Identity: theory Resource_Identity.RI_RI4b5_Examples
+Resource_Identity: theory Resource_Identity.RI_Strong_Congruence
+Resource_Identity: theory Resource_Identity.RI_RI4b3_Examples 100% (0.210s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Inversion 100% (0.527s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_SC_Transport 100% (0.309s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4b4_Examples 100% (0.163s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Primitive_Matching 100% (0.219s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Act_Alignment 100% (0.210s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Reduction_Matching 100% (0.103s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Marked_Replacement_Family 100% (0.089s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Uniform_Input_Equivalence
+Resource_Identity: theory Resource_Identity.RI_Input_Full_Abstraction
+Resource_Identity: theory Resource_Identity.RI_RI4c1_Examples
+Resource_Identity: theory Resource_Identity.RI_RI4b5_Examples 100% (0.158s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Strong_Congruence 100% (0.144s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Uniform_Input_Equivalence 100% (0.092s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_Input_Full_Abstraction 100% (0.111s cumulated time)
+Resource_Identity: theory Resource_Identity.RI_RI4c1_Examples 100% (0.150s cumulated time)
+Timing Resource_Identity (2 threads, 67.913s elapsed time, 90.171s cpu time, 9.575s GC time, factor 1.33)
+Finished Resource_Identity (0:01:09 elapsed time, 0:01:31 cpu time, factor 1.32)
+
+Finished at Tue Dec 1 21:16:43 GMT+9 2026
+0:01:14 elapsed time, 0:01:31 cpu time, factor 1.23
