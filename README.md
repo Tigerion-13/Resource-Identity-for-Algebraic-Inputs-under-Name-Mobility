@@ -66,3 +66,8 @@ See [CITATION.cff](CITATION.cff).
 
 This repository will be extended as further results
 are formalized and machine-checked.
+
+## License
+
+The formalization is distributed under the
+[BSD 2-Clause License](LICENSE).
