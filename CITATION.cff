@@ -1,11 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this formalization, please cite this repository."
+message: "If you use this formalization, please cite the corresponding archived release."
 title: "Resource Identity for Algebraic Inputs under Name Mobility: An Isabelle/HOL Formalization"
 type: software
 authors:
   - family-names: Sagi
     given-names: Taiga
     affiliation: "Graduate School of Informatics, Nagoya University, Japan"
-version: 1.0.0
+version: "1.1.0"
 repository-code: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility"
 license: BSD-2-Clause
+abstract: >-
+  Isabelle/HOL formalization of resource identity for algebraic inputs under
+  name mobility, covering occurrence and interface-sharing disciplines,
+  finite one-shot separation, operational adequacy, finite input full
+  abstraction, and root weak labelled full abstraction.
+keywords:
+  - Isabelle/HOL
+  - process calculi
+  - resource identity
+  - name mobility
+  - nominal techniques
+  - full abstraction
