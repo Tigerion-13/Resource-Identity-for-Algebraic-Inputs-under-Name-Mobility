@@ -1,0 +1,541 @@
+Started at Thu Dec 10 08:26:14 GMT+9 2026 (polyml-5.9.2_x86_64_32-linux on <AUTHOR_HOST>)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-linux"
+ML_HOME="<AUTHOR_HOME>/Isabelle2026/contrib/polyml-5.9.2-6/x86_64_32-linux"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session HOL/HOL-Library (main timing)
+Session AFP/FinFun (AFP)
+Session HOL/HOL-Computational_Algebra (main timing)
+Session AFP/Nominal2 (AFP)
+Session Unsorted/DIM2_D_group
+Session Unsorted/IF9C_R16
+Session Unsorted/IF10
+Cleaned DIM2_D_group
+Cleaned IF9C_R16
+Cleaned IF10
+Building DIM2_D_group ...
+DIM2_D_group: theory DIM2_D_group.RI_Atoms
+DIM2_D_group: theory DIM2_D_group.DIM2_Abstract_Grade
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Core
+DIM2_D_group: theory HOL-Computational_Algebra.Factorial_Ring
+DIM2_D_group: theory DIM2_D_group.DIM2_Old_Vectors
+DIM2_D_group: theory DIM2_D_group.RI_Dimension_Syntax
+DIM2_D_group: theory DIM2_D_group.DIM2_Abstract_Grade 100% (0.144s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Atoms 100% (1.101s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Core 100% (0.378s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Old_Vectors 100% (0.119s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Dimension_Correspondence
+DIM2_D_group: theory DIM2_D_group.DIM2_Restricted_Vectors
+DIM2_D_group: theory DIM2_D_group.RI_Dimensions
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Expr
+DIM2_D_group: theory DIM2_D_group.RI_Dimensions 100% (0.350s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Dimension_Syntax 100% (0.919s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Dimension_Correspondence 100% (0.800s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Restricted_Vectors 100% (0.077s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Evaluation
+DIM2_D_group: theory DIM2_D_group.RI_Input_Roles
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Expr 100% (2.207s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Evaluation 100% (0.188s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Input_Mobility
+DIM2_D_group: theory DIM2_D_group.RI_Canonical_Resources
+DIM2_D_group: theory DIM2_D_group.RI_Input_Roles 100% (0.293s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Input_Mobility 100% (0.181s cumulated time)
+DIM2_D_group: theory HOL-Computational_Algebra.Euclidean_Algorithm
+DIM2_D_group: theory HOL-Computational_Algebra.Factorial_Ring 100% (7.875s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Examples
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Polynomial
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Resource_Examples
+DIM2_D_group: theory DIM2_D_group.RI_Static_Typing
+DIM2_D_group: theory DIM2_D_group.RI_Typed_Aggregation
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Typed_Aggregation
+DIM2_D_group: theory HOL-Library.More_List
+DIM2_D_group: theory DIM2_D_group.RI_Canonical_Resources 100% (4.331s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Polynomial 100% (0.309s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Static_Typing 100% (0.309s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Typed_Aggregation 100% (0.081s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Resource_Examples 100% (0.091s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Resource_Examples 100% (0.114s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Typed_Aggregation 100% (0.127s cumulated time)
+DIM2_D_group: theory HOL-Computational_Algebra.Primes
+DIM2_D_group: theory HOL-Library.More_List 100% (0.410s cumulated time)
+DIM2_D_group: theory HOL-Computational_Algebra.Euclidean_Algorithm 100% (5.077s cumulated time)
+DIM2_D_group: theory HOL-Computational_Algebra.Polynomial
+DIM2_D_group: theory HOL-Computational_Algebra.Primes 100% (11.769s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Grid
+DIM2_D_group: theory HOL-Computational_Algebra.Polynomial 100% (13.473s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Reflection
+DIM2_D_group: theory DIM2_D_group.RI_Value_Equality
+DIM2_D_group: theory DIM2_D_group.RI_Nominal_Static
+DIM2_D_group: theory DIM2_D_group.RI_Presentation_Tests
+DIM2_D_group: theory DIM2_D_group.DIM2_Grade_Instances
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Syntax
+DIM2_D_group: theory DIM2_D_group.DIM2_Free_Group
+DIM2_D_group: theory DIM2_D_group.RI_Finite_Test_Separation
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Grid 100% (0.577s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Poly_Reflection 100% (0.172s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Value_Equality 100% (0.300s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Nominal_Static 100% (0.178s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Grade_Instances 100% (0.271s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Presentation_Tests 100% (0.161s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Test_Data
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Integer_Test_Payload
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Semantics
+DIM2_D_group: theory DIM2_D_group.RI_Presentation_Mobility
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Algebra_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Process_Syntax
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Syntax 100% (2.020s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Semantics 100% (0.681s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Transport 100% (0.305s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Finite_Test_Separation 100% (0.851s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Presentation_Mobility 100% (0.240s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Test_Data 100% (0.251s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Integer_Test_Payload 100% (0.227s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Free_Group 100% (2.238s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Algebra_Transport 100% (0.554s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Static_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Process_Typing
+DIM2_D_group: theory DIM2_D_group.RI_Process_Scope
+DIM2_D_group: theory DIM2_D_group.RI_Process_Substitution_Typing
+DIM2_D_group: theory DIM2_D_group.RI_Process_Syntax 100% (3.550s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Static_Checks 100% (0.181s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_Typing 100% (0.152s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_Scope 100% (0.285s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Process_Substitution_Checks
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Static_Replay
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Process_Substitution_Typing
+DIM2_D_group: theory DIM2_D_group.RI_Substitution_Properties
+DIM2_D_group: theory DIM2_D_group.RI_Process_Substitution_Typing 100% (0.559s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Process_Substitution_Checks 100% (0.183s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Process_Substitution_Typing 100% (0.211s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Static_Replay 100% (0.793s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Substitution_Functionality
+DIM2_D_group: theory DIM2_D_group.RI_Substitution_Composition_Properties
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Substitution_Function
+DIM2_D_group: theory DIM2_D_group.RI_Static_Strengthening
+DIM2_D_group: theory DIM2_D_group.RI_Process_Strengthening
+DIM2_D_group: theory DIM2_D_group.RI_Value_Map_Equivalence
+DIM2_D_group: theory DIM2_D_group.DIM2_Functional_Substitution_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Structural_Congruence
+DIM2_D_group: theory DIM2_D_group.RI_Substitution_Properties 100% (1.836s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Substitution_Composition_Properties 100% (0.606s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Static_Strengthening 100% (0.108s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_Strengthening 100% (0.116s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Substitution_Functionality 100% (0.192s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Substitution_Function 100% (0.197s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Value_Map_Equivalence 100% (0.105s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Resource_Checks
+DIM2_D_group: theory DIM2_D_group.RI_SC_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Regression_SC_Transport
+DIM2_D_group: theory DIM2_D_group.RI_SC_Substitution
+DIM2_D_group: theory DIM2_D_group.RI_Regression_SC_Substitution
+DIM2_D_group: theory DIM2_D_group.RI_SC_Strengthening
+DIM2_D_group: theory DIM2_D_group.RI_Value_Substitution_Congruence
+DIM2_D_group: theory DIM2_D_group.RI_Primitive_Reduction
+DIM2_D_group: theory DIM2_D_group.RI_Reduction
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Reduction
+DIM2_D_group: theory DIM2_D_group.RI_Reduction_Exposure
+DIM2_D_group: theory DIM2_D_group.DIM2_Functional_Substitution_Checks 100% (0.217s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Resource_Checks 100% (0.450s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Structural_Congruence 100% (0.286s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_SC_Transport 100% (0.228s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_SC_Substitution 100% (0.314s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_SC_Strengthening 100% (0.195s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Primitive_Reduction 100% (0.428s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Reduction 100% (0.096s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_SC_Transport 100% (0.177s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_SC_Substitution 100% (0.198s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Value_Substitution_Congruence 100% (0.270s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Reduction_Exposure
+DIM2_D_group: theory DIM2_D_group.RI_Reduction_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Weak_Contextual_Equivalence
+DIM2_D_group: theory DIM2_D_group.RI_Reduction_Exposure 100% (0.999s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Reduction_Transport 100% (0.573s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Reduction 100% (0.315s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Reduction_Exposure 100% (0.194s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Test_Payload
+DIM2_D_group: theory DIM2_D_group.DIM2_Reduction_Checks
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Test_Matching
+DIM2_D_group: theory DIM2_D_group.RI_Weak_Contextual_Equivalence 100% (2.063s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Integer_Test_Payload 100% (0.203s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Test_Matching_Recovery
+DIM2_D_group: theory DIM2_D_group.RI_Public_Input_SC
+DIM2_D_group: theory DIM2_D_group.DIM2_Reduction_Checks 100% (1.420s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Test_Matching 100% (1.666s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Test_Matching_Recovery 100% (0.329s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Test_Exposure
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Actual_Test_Aggregate
+DIM2_D_group: theory DIM2_D_group.RI_Test_Suffix_Reflection
+DIM2_D_group: theory DIM2_D_group.RI_Public_Input_SC 100% (1.596s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Test_Exposure 100% (0.194s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Actual_Test_Aggregate 100% (0.041s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Receiver_Suffix_Reflection
+DIM2_D_group: theory DIM2_D_group.RI_Receiver_Pre_SC
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Adequacy
+DIM2_D_group: theory DIM2_D_group.RI_Regression_One_Shot_Adequacy
+DIM2_D_group: theory DIM2_D_group.RI_Fixed_Sync_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Fixed_Sync_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Sync_Derivative_Congruence
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Sync_Derivative_Congruence
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Substitution
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Primitive_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Marked_SC_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_Primitive_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Test_Suffix_Reflection 100% (0.358s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Receiver_Pre_SC 100% (0.417s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Receiver_Suffix_Reflection 100% (0.192s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_One_Shot_Adequacy 100% (0.104s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Fixed_Sync_Transport 100% (0.289s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_One_Shot_Adequacy 100% (0.343s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Fixed_Sync_Transport 100% (0.256s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Sync_Derivative_Congruence 100% (0.254s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Substitution 100% (0.327s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Sync_Derivative_Congruence 100% (0.059s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Primitive_Transport 100% (0.140s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_SC_Transport
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Replacement_Closure
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_Replacement_Family
+DIM2_D_group: theory DIM2_D_group.RI_Uniform_Input_Equivalence
+DIM2_D_group: theory DIM2_D_group.RI_Input_Full_Abstraction
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Input_Full_Abstraction
+DIM2_D_group: theory DIM2_D_group.RI_Process_Actions
+DIM2_D_group: theory DIM2_D_group.DIM2_Input_FA_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Marked_SC_Transport 100% (0.959s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Marked_Replacement_Closure 100% (0.522s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_Primitive_Transport 100% (0.259s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_SC_Transport 100% (0.221s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Marked_Replacement_Family 100% (0.162s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Uniform_Input_Equivalence 100% (0.214s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Input_Full_Abstraction 100% (0.126s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_Input_Full_Abstraction 100% (0.243s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_LTS
+DIM2_D_group: theory DIM2_D_group.RI_LTS_Introduction
+DIM2_D_group: theory DIM2_D_group.RI_Regression_LTS_Introduction
+DIM2_D_group: theory DIM2_D_group.RI_Process_Residual_Alpha
+DIM2_D_group: theory DIM2_D_group.DIM2_Input_FA_Checks 100% (0.828s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_Actions 100% (1.384s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Process_LTS 100% (0.289s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_LTS_Introduction 100% (0.088s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Regression_LTS_Introduction 100% (0.263s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Completion
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Operational_Replay
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Prescribed_Matching
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Provider_Positions
+DIM2_D_group: theory DIM2_D_group.RI_Process_Residual_Alpha 100% (0.711s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Completion 100% (0.463s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Prescribed_Matching 100% (0.538s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Operational_Replay 100% (1.504s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Public_Lookup
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Cut_Lifting
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Provider_Positions 100% (21.411s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Public_Lookup 100% (0.315s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Demand_Semantics
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Routed_VSync
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Cut_Lifting 100% (0.846s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Demand_Semantics 100% (1.145s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Record_Decomposition
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Routed_VSync 100% (0.538s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Labelled_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Worlds
+DIM2_D_group: theory DIM2_D_group.RI_Semantic_Demand_Orbit
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Restriction
+DIM2_D_group: theory DIM2_D_group.RI_World_Demand_Action
+DIM2_D_group: theory DIM2_D_group.RI_Boundary_Record_Decomposition 100% (3.804s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Labelled_Checks 100% (0.473s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Worlds 100% (0.568s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Semantic_Demand_Orbit 100% (0.400s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Restriction 100% (0.506s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Residual_Coordinates
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Name_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Alpha_Discharge
+DIM2_D_group: theory DIM2_D_group.RI_World_Demand_Action 100% (0.466s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Residual_Coordinates 100% (0.799s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Residual 100% (0.267s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Residual 100% (0.271s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Residual_Lifting
+DIM2_D_group: theory DIM2_D_group.RI_Config_Graph_Lifting
+DIM2_D_group: theory DIM2_D_group.RI_Public_Discharge_Alpha
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_NB
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Alpha_Discharge 100% (0.799s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Residual_Lifting 100% (0.154s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Config_Graph_Lifting 100% (0.610s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Public_Discharge_Alpha 100% (0.348s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Residual_World_Extension
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Residual_World
+DIM2_D_group: theory DIM2_D_group.RI_Name_Residual_World
+DIM2_D_group: theory DIM2_D_group.RI_Supplied_Demand_World_Completion
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_NB 100% (0.572s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Residual_World_Extension 100% (0.475s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Residual_World 100% (0.312s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Handle_Residual_World 100% (0.308s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Binding_Square
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Handle_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Name_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Binding_Lifting
+DIM2_D_group: theory DIM2_D_group.RI_Semantic_Weak_BOut
+DIM2_D_group: theory DIM2_D_group.RI_Fresh_Name_Substitution
+DIM2_D_group: theory DIM2_D_group.RI_Supplied_Demand_World_Completion 100% (0.837s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Binding_Square 100% (0.505s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Name_Residual 100% (0.234s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Handle_Residual 100% (0.236s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Promotion_Binding_Lifting 100% (0.299s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Semantic_Weak_BOut 100% (0.504s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Challenge
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Clauses
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Nominal_Replay
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Greatest
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Tau_Matching
+DIM2_D_group: theory DIM2_D_group.RI_Name_Challenge_Completion
+DIM2_D_group: theory DIM2_D_group.RI_Fresh_Name_Substitution 100% (0.561s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_Challenge 100% (0.291s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Clauses 100% (0.269s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Greatest 100% (0.129s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Tau_Matching 100% (0.130s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Barb_Preservation
+DIM2_D_group: theory DIM2_D_group.DIM2_Nominal_Checks
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Promotion_Seven_Fields
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Promotion_Closure
+DIM2_D_group: theory DIM2_D_group.DIM2_Nominal_Checks 100% (0.303s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Challenge_Completion 100% (0.636s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Barb_Preservation 100% (0.700s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Promotion_Seven_Fields 100% (0.773s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Nominal_Replay 100% (1.317s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_NWSS_Checks
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Foreign_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Bound_Output_Exposure_Converse
+DIM2_D_group: theory DIM2_D_group.RI_Owner_SC_Compatible_Transport
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Promotion_Closure 100% (0.603s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_NWSS_Checks 100% (0.254s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Foreign_Residual 100% (0.542s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Bound_Output_Exposure_Converse 100% (0.322s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Owner_SC_Transport
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_BOut_Field
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Out_Field
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Tau_Field
+DIM2_D_group: theory DIM2_D_group.RI_Owner_SC_Compatible_Transport 100% (0.764s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Owner_SC_Transport 100% (0.222s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_BOut_Field 100% (0.438s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Out_Field 100% (0.516s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_LTS_Weakening
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_VIn_Field
+DIM2_D_group: theory DIM2_D_group.RI_Seal_Semantic_NIn_Inversion
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_NIn_Field
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Tau_Field 100% (0.290s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Demand_LTS_Weakening 100% (0.437s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_VIn_Field 100% (0.504s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Seal_Semantic_NIn_Inversion 100% (0.492s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Closure
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Finite_Unary
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Parallel_Mixed
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_NIn_Field 100% (0.446s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Seal_Closure 100% (0.246s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Finite_Unary 100% (0.653s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Seal_Causal_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Parallel_Cuts
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Public_Packet
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Receiver_Cuts
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Parallel_Mixed 100% (1.965s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Seal_Causal_Checks 100% (0.280s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Parallel_Cuts 100% (0.151s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Public_Packet 100% (0.378s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Joint_VSync
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Receiver_Cuts 100% (2.707s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Routed_Partition
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Cross_Provider_Packet
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Joint_VSync 100% (1.332s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Routed_Partition 100% (0.306s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Indexed_External
+DIM2_D_group: theory DIM2_D_group.RI_Causal_All_Cut
+DIM2_D_group: theory DIM2_D_group.RI_Causal_All_Residual_Generators
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Cross_Provider_Packet 100% (1.711s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Indexed_External 100% (0.142s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_All_Cut 100% (0.730s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Context_Erasure
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Leaf_Owners
+DIM2_D_group: theory DIM2_D_group.RI_Causal_All_Residual_Generators 100% (1.194s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Context_Erasure 100% (0.311s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Colour_Context
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Routed_Recombination
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Actual_VSync
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Leaf_Owners 100% (0.801s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Colour_Context 100% (1.432s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Routed_Recombination 100% (0.177s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Causal_VSync_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_Cases
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_Coverage
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Actual_VSync 100% (0.868s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Causal_VSync_Checks 100% (0.534s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_Cases 100% (0.476s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Public_NCom_Matching
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Private_Tau_Coverage
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Private_Close
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_Coverage 100% (0.775s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Public_NCom_Matching 100% (0.994s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Private_Tau_Coverage 100% (0.137s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Complete_Tau
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_One_Layer
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Private_Close 100% (0.755s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Complete_Tau 100% (0.620s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Budget_One_Tau
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Fresh_Challenge_Absorption
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Closure_Complete
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Tau_One_Layer 100% (1.074s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Budget_One_Tau 100% (0.819s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Fresh_Challenge_Absorption 100% (0.459s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Composition
+DIM2_D_group: theory DIM2_D_group.RI_Root_NWSS
+DIM2_D_group: theory DIM2_D_group.DIM2_D_NWSS_Replay
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Bridge
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Candidate
+DIM2_D_group: theory DIM2_D_group.RI_Root_Head_Inversion
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Order
+DIM2_D_group: theory DIM2_D_group.RI_Causal_Closure_Complete 100% (0.567s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_NWSS_Composition 100% (0.281s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_NWSS 100% (0.165s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Bridge 100% (0.113s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Candidate 100% (0.266s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Head_Inversion 100% (0.600s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_NWSS_Replay 100% (0.457s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Tau
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Actual_Discharge
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Acquisition_Outer
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Order 100% (2.296s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Tau 100% (0.472s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Actual_Discharge 100% (0.693s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Receive_Exact
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Restoring_Plan
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Acquisition_Outer 100% (1.051s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Receive_Exact 100% (0.982s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Finite_Promotion
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Input_Fields
+DIM2_D_group: theory DIM2_D_group.RI_Name_Prefix_Compatibility
+DIM2_D_group: theory DIM2_D_group.RI_Value_Prefix_Mon
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Restoring_Plan 100% (0.410s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Finite_Promotion 100% (0.115s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Name_Prefix_Compatibility 100% (0.655s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Value_Prefix_Compatibility
+DIM2_D_group: theory DIM2_D_group.RI_Control_Head_Reduction
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Prefix_Image
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Selected_Path
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Bilateral_Terminal
+DIM2_D_group: theory DIM2_D_group.RI_Value_Prefix_Mon 100% (1.112s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Value_Prefix_Compatibility 100% (0.130s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Control_Head_Reduction 100% (0.635s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Input_Fields 100% (1.259s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Selected_Path 100% (0.665s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Record_Phases
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Guard_Phase
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Output_Terminal_Assembly
+DIM2_D_group: theory DIM2_D_group.RI_Replication_Tau
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Packet_Record
+DIM2_D_group: theory DIM2_D_group.RI_Replication_Compatibility
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Acquisition_Record
+DIM2_D_group: theory DIM2_D_group.RI_Guard_Prefix_Image 100% (0.801s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Replication_Tau 100% (0.499s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Record_Phases 100% (0.119s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Guard_Phase 100% (0.502s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Packet_Record 100% (0.903s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Bilateral_Terminal 100% (0.434s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Output_Terminal_Assembly 100% (0.082s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Owner_Trace
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Conditional
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Complete
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Reduction
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Isolation
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Delay_NWSS
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Name_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Selected_Value
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Candidate
+DIM2_D_group: theory DIM2_D_group.RI_Replication_Compatibility 100% (1.708s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Conditional 100% (0.060s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Soundness_Complete 100% (0.162s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Reduction 100% (0.101s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Isolation 100% (0.320s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Name_Residual 100% (0.121s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Delay_NWSS 100% (0.323s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Owner_Trace 100% (1.344s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Acquisition_Record 100% (0.297s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Root_Soundness_Checks
+DIM2_D_group: theory DIM2_D_group.DIM2_Root_Soundness_Checks 100% (0.300s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Selected_Value 100% (0.183s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Admin
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Discharge_Proof
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Candidate 100% (17.946s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Value_Residual
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Complete
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Leaf_Output
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Leaf_Output_Path
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Acquired_Value
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Value_Field
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Admin 100% (0.307s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Beta_Value_Residual 100% (0.281s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Pack_Discharge_Proof 100% (0.270s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Discharge_Complete 100% (0.320s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Leaf_Output 100% (0.306s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Leaf_Output_Path 100% (0.251s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Acquired_Value 100% (0.926s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Name_Reflection
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Name_Field
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Value_Field 100% (0.818s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Name_Reflection 100% (1.151s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Bound_Field
+DIM2_D_group: theory DIM2_D_group.RI_Root_Full_Abstraction
+DIM2_D_group: theory DIM2_D_group.DIM2_Root_Completeness_Checks
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Name_Field 100% (0.637s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Completion_Bound_Field 100% (1.004s cumulated time)
+DIM2_D_group: theory DIM2_D_group.RI_Root_Full_Abstraction 100% (0.429s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Free_Grade_Checks
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Family_Transport
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Transport_Checks
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Syntax
+DIM2_D_group: theory DIM2_D_group.DIM2_Root_Completeness_Checks 100% (0.265s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_Free_Grade_Checks 100% (0.482s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Family_Transport 100% (0.335s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Transport_Checks 100% (0.131s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Static
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Syntax 100% (5.731s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Operational
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Static 100% (4.384s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_NWSS
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Checks
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Operational 100% (7.133s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_NWSS 100% (0.845s cumulated time)
+DIM2_D_group: theory DIM2_D_group.DIM2_D_Distinct_Checks 100% (0.246s cumulated time)
+Timing DIM2_D_group (2 threads, 205.811s elapsed time, 262.671s cpu time, 26.141s GC time, factor 1.28)
+Finished DIM2_D_group (0:03:51 elapsed time, 0:04:59 cpu time, factor 1.29)
+Building IF9C_R16 ...
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Indexed
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Residuals
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Resource
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Selected_Boundary
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Static
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Test_Reindex
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Transport_Oracle
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Paper_Interface
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Static 100% (0.809s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Resource 100% (0.103s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Indexed 100% (0.301s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Test_Reindex 100% (0.246s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Residuals 100% (0.547s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Selected_Boundary 100% (0.116s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Transport_Oracle 100% (0.104s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Oracle
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Paper_Interface 100% (0.634s cumulated time)
+IF9C_R16: theory IF9C_R16.RI_IF9C_R16_Oracle 100% (0.668s cumulated time)
+Timing IF9C_R16 (2 threads, 2.797s elapsed time, 3.793s cpu time, 0.154s GC time, factor 1.36)
+Finished IF9C_R16 (0:00:07 elapsed time, 0:00:09 cpu time, factor 1.23)
+Running IF10 ...
+IF10: theory IF10.RI_IF10_Factors
+Timing IF10 (2 threads, 0.406s elapsed time, 0.433s cpu time, 0.016s GC time, factor 1.07)
+Finished IF10 (0:00:01 elapsed time)
+
+Finished at Thu Dec 10 08:30:28 GMT+9 2026
+0:04:13 elapsed time, 0:05:10 cpu time, factor 1.22

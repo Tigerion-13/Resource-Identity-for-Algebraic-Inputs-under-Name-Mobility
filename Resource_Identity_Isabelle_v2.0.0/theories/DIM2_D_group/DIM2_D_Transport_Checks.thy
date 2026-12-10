@@ -1,0 +1,72 @@
+theory DIM2_D_Transport_Checks
+  imports DIM2_D_Family_Transport
+begin
+
+text \<open>These are candidate certificates for the common-carrier replay and
+  the separate coordinate maps. This is not a theorem identifying two
+  independently generated Nominal2 process types.\<close>
+
+lemmas dim2_d_replay_equalities =
+  dim2_d_typed_map_eq dim2_d_input_dim_eq dim2_d_value_adm_eq
+  dim2_d_typed_vsubst_eq dim2_d_value_eq_eq dim2_d_closed_eval_eq
+  dim2_d_ncond_names_eq dim2_d_vatom_wf_eq dim2_d_ncond_wf_eq
+  dim2_d_vcond_wf_eq dim2_d_ncond_rename_eq dim2_d_vcond_subst_eq
+  dim2_d_nsat_eq dim2_d_vtruth_eq dim2_d_vsat_eq
+  dim2_d_vverdict_eq dim2_d_nverdict_eq dim2_d_ncond_eq_eq
+  dim2_d_vcond_eq_eq dim2_d_ctx_extends_eq dim2_d_proc_names_eq
+  dim2_d_proc_vars_eq dim2_d_proc_wf_eq dim2_d_subst_pair_eq
+  dim2_d_proc_subst_eq dim2_d_payload_resources_eq dim2_d_sc_eq
+  dim2_d_provider_enum_eq dim2_d_prim_eq dim2_d_red_eq
+  dim2_d_act_wf_eq dim2_d_ctx_wf_eq dim2_d_output_on_eq
+  dim2_d_barb_eq dim2_d_weak_barb_eq dim2_d_weak_family_eq
+  dim2_d_weak_equiv_eq dim2_d_demand_subjects_eq dim2_d_demand_restrict_eq
+  dim2_d_value_dim_at_eq dim2_d_demand_ok_eq dim2_d_demand_target_eq
+  dim2_d_demand_assignment_eq dim2_d_demand_subst_eq dim2_d_canonical_demand_eq
+  dim2_d_demand_providers_eq dim2_d_action_names_eq dim2_d_action_vctx_eq
+  dim2_d_action_wf_eq dim2_d_lts_ok_eq dim2_d_lts_eq
+  dim2_d_demand_move_eq dim2_d_action_move_eq dim2_d_base_fixes_eq
+  dim2_d_residual_alpha_eq dim2_d_residual_class_eq dim2_d_lts_class_eq
+  dim2_d_demand_completion_eq dim2_d_world_wf_eq dim2_d_refs_eq
+  dim2_d_chart_ok_eq dim2_d_chart_env_eq dim2_d_name_only_perm_eq
+  dim2_d_chart_refresh_eq dim2_d_config_rep_eq dim2_d_config_orbit_eq
+  dim2_d_config_class_eq dim2_d_config_carrier_eq dim2_d_sem_demand_ok_eq
+  dim2_d_realize_demand_eq dim2_d_ref_dimension_eq dim2_d_sem_demand_target_eq
+  dim2_d_sem_demand_class_step_eq dim2_d_public_extension_eq dim2_d_bout_class_step_eq
+  dim2_d_world_iso_eq dim2_d_iso_realizes_eq dim2_d_world_action_eq
+  dim2_d_nb_ok_eq dim2_d_nb_realize_eq dim2_d_nb_target_eq
+  dim2_d_nb_class_step_eq dim2_d_single_move_eq dim2_d_name_res_alpha_eq
+  dim2_d_name_res_class_eq dim2_d_name_res_carrier_eq dim2_d_name_res_open_eq
+  dim2_d_handle_res_alpha_eq dim2_d_handle_res_class_eq dim2_d_handle_res_open_eq
+  dim2_d_bout_res_step_eq dim2_d_nin_res_step_eq dim2_d_demand_joint_move_eq
+  dim2_d_dres_rep_eq dim2_d_dres_orbit_eq dim2_d_demand_res_alpha_eq
+  dim2_d_demand_res_class_eq dim2_d_sem_supply_ok_eq dim2_d_sem_discharge_raw_eq
+  dim2_d_sem_discharge_eq dim2_d_config_graph_eq dim2_d_public_discharge_raw_eq
+  dim2_d_value_discharge_raw_eq dim2_d_public_discharge_eq dim2_d_value_discharge_eq
+  dim2_d_handle_seal_raw_eq dim2_d_handle_seal_eq dim2_d_promotion_eq
+  dim2_d_sem_tau_star_eq dim2_d_sem_weak_out_eq dim2_d_weak_bout_at_eq
+  dim2_d_weak_bout_res_eq dim2_d_known_receive_raw_eq dim2_d_known_receive_eq
+  dim2_d_name_close_at_eq dim2_d_fresh_receive_eq dim2_d_known_receive_res_eq
+  dim2_d_known_challenge_raw_eq dim2_d_known_challenge_eq dim2_d_fresh_challenge_eq
+  dim2_d_demand_challenge_eq dim2_d_nwss_tau_at_eq dim2_d_nwss_nin_at_eq
+  dim2_d_nwss_vin_at_eq dim2_d_nwss_out_at_eq dim2_d_nwss_bout_at_eq
+  dim2_d_nwss_pdis_at_eq dim2_d_nwss_vdis_at_eq dim2_d_nwss_mon_at_eq
+  dim2_d_nwss_world_at_eq dim2_d_nwss_obligations_eq dim2_d_nwss_eq
+  dim2_d_nwss_union_eq dim2_d_nwss_equiv_eq dim2_d_root_chart_eq
+  dim2_d_root_class_eq dim2_d_root_nwss_eq
+
+lemmas dim2_d_coordinate_facts = dim2_d_vector_one_eq dim2_d_vector_mul_eq
+  dim2_d_vector_inv_eq dim2_d_kind_bij dim2_d_kctx_bij dim2_d_vctx_bij
+  dim2_d_kctx_dom dim2_d_vctx_dom dim2_d_kctx_update dim2_d_vctx_update
+  dim2_d_input_transport dim2_d_value_transport dim2_d_family_bij
+  dim2_d_vector_nwss_transport dim2_d_vector_nwss_current
+  dim2_d_vector_nwss_equiv_transport dim2_d_replayed_root_fa
+
+ML \<open>
+  val dim2_d_facts = @{thms dim2_d_replay_equalities dim2_d_coordinate_facts};
+  val dim2_d_oracles = Thm_Deps.all_oracles dim2_d_facts;
+  val _ = if null dim2_d_oracles then
+    writeln ("DIM2 D selected-fact oracle audit: 0 oracles; facts=" ^
+      Int.toString (length dim2_d_facts))
+    else error "DIM2 D selected-fact oracle audit failed";
+\<close>
+end

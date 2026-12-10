@@ -1,0 +1,95 @@
+{
+  "inputs": {
+    "Resource_Identity_v2.0.0_release_kit(1).zip": "e5a4a31ccd7e8909535f82dc67ca010618449227086011f1bedf08b9cb13f13b",
+    "RI_RELEASE_SOURCE_SNAPSHOT.tar.gz": "8a22b874d1ec9dd960df6a47a52ff8b28abea9e8a548329946169fb4b8ff3a0c",
+    "IF10B_recorded_results.tar(1).gz": "fae717e4555b561ceee7b681057e3817f0d178e8e72955ca83bbb0ec71117349",
+    "AFP_Nominal2_SHA256SUMS.txt": "f6b3921ec756fef62c21cf618fa1e7c47d7dc81b371185fd28c9a9b13dd19a9a",
+    "IF10B_axiom_results.tar(1).gz": "5a780abb73d235a5aafab673b13a65d45583d78d14339cb6e0e8db13f8075eb8"
+  },
+  "logs": [
+    {
+      "path": "recorded/after.log",
+      "raw_sha256": "bfa29a77f65e854645ad2376b10c76a10087f26c3c908acacb4d5a96d13a5e39",
+      "distributed_sha256": "02a883c6205772972d32e76ed367e6a68d376dd52c39313155cfe986fd1ee316",
+      "redacted": true
+    },
+    {
+      "path": "recorded/api-excerpts.log",
+      "raw_sha256": "307e06fd15bff197c882c798fe6d94008bdd13e61c45c5e75f8ec9f11de5603c",
+      "distributed_sha256": "307e06fd15bff197c882c798fe6d94008bdd13e61c45c5e75f8ec9f11de5603c",
+      "redacted": false
+    },
+    {
+      "path": "recorded/before.log",
+      "raw_sha256": "bfa29a77f65e854645ad2376b10c76a10087f26c3c908acacb4d5a96d13a5e39",
+      "distributed_sha256": "02a883c6205772972d32e76ed367e6a68d376dd52c39313155cfe986fd1ee316",
+      "redacted": true
+    },
+    {
+      "path": "recorded/process_theories_help.log",
+      "raw_sha256": "f6068fe6f53210c165ed07d255fcb7046c5e57ba134bd36082a61b2f2ff4ece6",
+      "distributed_sha256": "f6068fe6f53210c165ed07d255fcb7046c5e57ba134bd36082a61b2f2ff4ece6",
+      "redacted": false
+    },
+    {
+      "path": "recorded/recorded-graph.tsv",
+      "raw_sha256": "5b320b817fe968b07dd0f6c6e38748849686ed06821554c1276535b531d39d48",
+      "distributed_sha256": "5b320b817fe968b07dd0f6c6e38748849686ed06821554c1276535b531d39d48",
+      "redacted": false
+    },
+    {
+      "path": "recorded/recorded-summary.json",
+      "raw_sha256": "8d059ac776987c71e2484df67465e140948bf81a7b65b906bedf5cf5557090a0",
+      "distributed_sha256": "8d059ac776987c71e2484df67465e140948bf81a7b65b906bedf5cf5557090a0",
+      "redacted": false
+    },
+    {
+      "path": "recorded/recorded.log",
+      "raw_sha256": "cde322f61dda08b6c5863dd53f80dddc9c987e5531d972f318488c8b4e980956",
+      "distributed_sha256": "823ff64097d8cea69c254cece9ab5908c5ffa3bec5c2a3c5a8c263c411cd1677",
+      "redacted": true
+    },
+    {
+      "path": "recorded/version.log",
+      "raw_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "distributed_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "redacted": false
+    },
+    {
+      "path": "axioms/after.log",
+      "raw_sha256": "bfa29a77f65e854645ad2376b10c76a10087f26c3c908acacb4d5a96d13a5e39",
+      "distributed_sha256": "02a883c6205772972d32e76ed367e6a68d376dd52c39313155cfe986fd1ee316",
+      "redacted": true
+    },
+    {
+      "path": "axioms/api-excerpts.log",
+      "raw_sha256": "307e06fd15bff197c882c798fe6d94008bdd13e61c45c5e75f8ec9f11de5603c",
+      "distributed_sha256": "307e06fd15bff197c882c798fe6d94008bdd13e61c45c5e75f8ec9f11de5603c",
+      "redacted": false
+    },
+    {
+      "path": "axioms/axioms.log",
+      "raw_sha256": "d95eaf5539221adacfe92cdbe02e7f8da0e7b92f33a2f997c421e408d8b49eb0",
+      "distributed_sha256": "d4668ed6670b6e15ae5519aa4cc85872b2f70e4f1cf9edefe7a77e47d8120f1d",
+      "redacted": true
+    },
+    {
+      "path": "axioms/before.log",
+      "raw_sha256": "bfa29a77f65e854645ad2376b10c76a10087f26c3c908acacb4d5a96d13a5e39",
+      "distributed_sha256": "02a883c6205772972d32e76ed367e6a68d376dd52c39313155cfe986fd1ee316",
+      "redacted": true
+    },
+    {
+      "path": "axioms/process_theories_help.log",
+      "raw_sha256": "f6068fe6f53210c165ed07d255fcb7046c5e57ba134bd36082a61b2f2ff4ece6",
+      "distributed_sha256": "f6068fe6f53210c165ed07d255fcb7046c5e57ba134bd36082a61b2f2ff4ece6",
+      "redacted": false
+    },
+    {
+      "path": "axioms/version.log",
+      "raw_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "distributed_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "redacted": false
+    }
+  ]
+}

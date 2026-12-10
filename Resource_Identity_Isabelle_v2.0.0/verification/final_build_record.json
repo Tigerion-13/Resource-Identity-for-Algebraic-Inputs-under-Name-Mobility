@@ -1,0 +1,55 @@
+{
+  "tested_candidate_zip_sha256": "c5c59ffc50b849b70c210b914a9a83341d14637f0b9c7366008b346b6a25f193",
+  "candidate_binding": "User-reported execution of RELEASE1 package; log does not embed ZIP hash or literal invocation. The candidate was recovered and its previously published digest independently confirmed.",
+  "input_archive_sha256": "34f9e142c0a3d13210030ccf10872e3304aeebb35ffd5fe0f1bf442e5050a221",
+  "finfun_manifest_sha256": "6bc2d6fdac40cfb6e0b45d6d40d01bf3e3b7775979ac1b9c4ea4a50073212ba7",
+  "isabelle": "Isabelle2026",
+  "sessions": {
+    "DIM2_D_group": 239,
+    "IF9C_R16": 9,
+    "IF10": 1
+  },
+  "cleaned_sessions": [
+    "DIM2_D_group",
+    "IF9C_R16",
+    "IF10"
+  ],
+  "isabelle_exit": 0,
+  "tee_exit": 0,
+  "post_build_verification": "PASS",
+  "elapsed": "0:04:13",
+  "cpu": "0:05:10",
+  "finished": "2026-12-10T08:30:28+09:00",
+  "logs": [
+    {
+      "path": "build.log",
+      "raw_sha256": "a8baf6be34ffda755921aef44b43baa7f7edb74cea1d636a287a0ecd18d0dda6",
+      "distributed_sha256": "9ef9403138873587fdad6dabbb30ec36e9413e20cc2d9e6fc6774b3af2eb8dde",
+      "redacted": true
+    },
+    {
+      "path": "version.log",
+      "raw_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "distributed_sha256": "dfaf21792eee7233cf1d3686b2de2a35b89b534eb0ab6ec9fce3314d3c001f16",
+      "redacted": false
+    },
+    {
+      "path": "after.log",
+      "raw_sha256": "b137a2da125da48b74ae0cc070c6e541e50356972c6696a6f6d625f6f29513c9",
+      "distributed_sha256": "b137a2da125da48b74ae0cc070c6e541e50356972c6696a6f6d625f6f29513c9",
+      "redacted": false
+    },
+    {
+      "path": "exit-status.txt",
+      "raw_sha256": "fe60ca1b1b90bea334c070e3b4b769a9d1565bd773da6d90d8fb946e1b4f7aad",
+      "distributed_sha256": "fe60ca1b1b90bea334c070e3b4b769a9d1565bd773da6d90d8fb946e1b4f7aad",
+      "redacted": false
+    }
+  ],
+  "limitations": [
+    "Parent heaps reused; no fresh AFP build claimed",
+    "No separately saved pre-build log or command line; unchanged runner performs pre-check and passes quick_and_dirty=false",
+    "AFP fingerprints are author-supplied, not independently checked against AFP bytes; exact AFP revision unknown",
+    "Final documentation-only repack has not itself been run in Isabelle"
+  ]
+}

@@ -1,0 +1,8 @@
+theory RI_IF9C_R16_Transport_Oracle
+  imports "DIM2_D_group.DIM2_D_Distinct_Checks"
+begin
+
+thm_oracles dim2_dx_final_audit_facts
+thm_deps dim2_dx_legacy_root_full_abstraction
+
+end

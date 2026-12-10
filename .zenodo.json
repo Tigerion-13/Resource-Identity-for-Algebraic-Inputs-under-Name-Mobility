@@ -1,0 +1,23 @@
+{
+  "title": "Resource Identity for Algebraic Inputs under Name Mobility: An Isabelle/HOL Formalization",
+  "creators": [
+    {
+      "name": "Sagi, Taiga",
+      "affiliation": "Graduate School of Informatics, Nagoya University, Japan"
+    }
+  ],
+  "version": "2.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "bsd-2-clause",
+  "description": "This software release contains an Isabelle/HOL formalization of resource identity for algebraic inputs in a typed name-passing calculus. It distinguishes occurrence-based acquisition from interface-sharing acquisition and studies how name mobility can identify communication interfaces and thereby affect resource presentations.\n\nThe development establishes finite separation, finite-input full abstraction, and whole-process weak labelled full abstraction at the empty-handle root, within a fixed resource discipline. It includes operational adequacy, typed replacement, selected boundary decomposition and paper-facing theorem interfaces. Version 2.0.0 generalizes dimension grades to an abstract abelian-group setting, includes free abelian and trivial-group instances, and proves full-carrier transport between independently represented legacy and generalized syntax and semantics. Four additional proof factors are provided.\n\nThe source distribution preserves three Isabelle2026 sessions successfully clean-built by the author on 10 December 2026 and includes build instructions, source fingerprints and a theorem index. Historical selected-root oracle and recorded-proof evidence is supplied separately. The automatic axiom provenance inventory retains unresolved type-class obligations and is not a complete axiom-independence certificate. Isabelle2026 and a compatible AFP installation are external dependencies; Nominal2 and FinFun file fingerprints are supplied, while the exact AFP revision is not recorded. The scope is the formal statements in the distributed sources, not complete certification of a separate or evolving paper manuscript. This independently versioned release includes post-submission results and does not claim conference acceptance or artifact evaluation.",
+  "keywords": [
+    "Isabelle/HOL",
+    "process calculi",
+    "resource identity",
+    "name mobility",
+    "nominal techniques",
+    "full abstraction",
+    "algebraic inputs"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "recorded": {
+    "groups": 109,
+    "roots": 151,
+    "nodes": 74895,
+    "distinct_edges": 638625,
+    "edge_rows": 638625,
+    "vertices": 75046,
+    "topological_sort": true,
+    "all_vertices_reachable": true,
+    "missing_endpoints": 0,
+    "oracle_nonzero_roots": 0,
+    "end_marker": 1
+  },
+  "axioms": {
+    "root_count": 151,
+    "PAxm_memberships": 245995,
+    "distinct_resolved": 2803,
+    "inventory_entries": 7088,
+    "unresolved_PA_xm": 0,
+    "MinProof": 0,
+    "record_proofs_level": 2,
+    "positive_control": [
+      1,
+      0
+    ],
+    "PClass_rows": 287,
+    "PClass_nonempty_roots": 142,
+    "PClass_sort_name_mismatches": 0,
+    "statuses": {
+      "UNRESOLVED_DEPENDENCIES": 142,
+      "PA_XM_INVENTORY_PROVENANCE_REVIEW_REQUIRED": 9
+    },
+    "automatic_result": [
+      "MANUAL_PROVENANCE_REVIEW_REQUIRED",
+      "142"
+    ],
+    "classification_heuristic": {
+      "definition-shaped": 2564,
+      "arity": 113,
+      "type-definition": 106,
+      "foundational": 20
+    },
+    "classification_by_origin": {
+      "other/definition-shaped": 1130,
+      "other/arity": 34,
+      "other/type-definition": 27,
+      "other/foundational": 20,
+      "project/definition-shaped": 1305,
+      "project/arity": 71,
+      "project/type-definition": 71,
+      "Nominal2/arity": 8,
+      "Nominal2/definition-shaped": 129,
+      "Nominal2/type-definition": 8
+    }
+  }
+}

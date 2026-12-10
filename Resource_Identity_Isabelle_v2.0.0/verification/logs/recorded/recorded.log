@@ -1,0 +1,25 @@
+Build started for Isabelle/IF10 ...
+Building HOL ...
+Finished HOL (0:03:48 elapsed time, 0:05:45 cpu time, factor 1.51)
+Building Nominal2 ...
+Finished Nominal2 (0:00:25 elapsed time, 0:00:39 cpu time, factor 1.57)
+Building DIM2_D_group ...
+Finished DIM2_D_group (0:03:47 elapsed time, 0:04:52 cpu time, factor 1.29)
+Building IF9C_R16 ...
+Finished IF9C_R16 (0:00:07 elapsed time, 0:00:09 cpu time, factor 1.22)
+Building IF10 ...
+Finished IF10 (0:00:04 elapsed time, 0:00:05 cpu time, factor 1.13)
+Running Draft ...
+
+Output (line 4 of "Draft/RI_IF10B_Recorded_Graph.thy"):
+structure IF10_Targets: sig val groups: (string * thm list) list end
+
+Output (line 119 of "Draft/RI_IF10B_Recorded_Graph.thy"):
+IF10B recorded graph file: <HOME>/IF10B_logs/dep.hqOHMxfP/recorded-graph.tsv
+
+Output (line 119 of "Draft/RI_IF10B_Recorded_Graph.thy"):
+IF10B_RECORDED_GRAPH_FINISHED: <HOME>/IF10B_logs/dep.hqOHMxfP/recorded-graph.tsv (74895 nodes; retained graph only)
+
+Output (line 119 of "Draft/RI_IF10B_Recorded_Graph.thy"):
+val result = Res (): unit Exn.result
+Finished Draft (0:00:05 elapsed time, 0:00:05 cpu time, factor 0.95)

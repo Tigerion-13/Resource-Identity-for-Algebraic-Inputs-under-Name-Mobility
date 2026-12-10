@@ -1,0 +1,290 @@
+[
+  {
+    "name": "RI_Integer_Test_Data.ri_typed_input_finite_separation",
+    "path": "theories/DIM2_D_group/RI_Integer_Test_Data.thy",
+    "line": 21,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Test_Reindex.ri_if9c_typed_separation_infinite_index",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Test_Reindex.thy",
+    "line": 230,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_One_Shot_Adequacy.ri_one_shot_adequacy",
+    "path": "theories/DIM2_D_group/RI_One_Shot_Adequacy.thy",
+    "line": 109,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Input_Full_Abstraction.ri_finite_input_full_abstraction",
+    "path": "theories/DIM2_D_group/RI_Input_Full_Abstraction.thy",
+    "line": 145,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Soundness_Complete.ri_root_soundness_complete",
+    "path": "theories/DIM2_D_group/RI_Root_Soundness_Complete.thy",
+    "line": 8,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Full_Abstraction.ri_root_completeness_complete",
+    "path": "theories/DIM2_D_group/RI_Root_Full_Abstraction.thy",
+    "line": 65,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Full_Abstraction.ri_root_full_abstraction",
+    "path": "theories/DIM2_D_group/RI_Root_Full_Abstraction.thy",
+    "line": 78,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_paper_root_full_abstraction",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 72,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if8_root_context_closure",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 40,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_Pack_Candidate.ri_pack_empty_sc",
+    "path": "theories/DIM2_D_group/RI_Pack_Candidate.thy",
+    "line": 117,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_subject_reduction",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 81,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_lemma2",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 95,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Resource.ri_if8_mobility_induced_resource_identification",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Resource.thy",
+    "line": 84,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_Demand_Completion.ri_lts_demand_full_exists",
+    "path": "theories/DIM2_D_group/RI_Demand_Completion.thy",
+    "line": 663,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_boundary",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 120,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_representatives",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 117,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_greatest",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 116,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_NWSS_Composition.ri_nwss_equiv_trans",
+    "path": "theories/DIM2_D_group/RI_NWSS_Composition.thy",
+    "line": 286,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_finite_separation",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 121,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_r16_full_carrier",
+    "path": "theories/IF9C_R16/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 126,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "DIM2_Abstract_Grade.ri_grade_bij",
+    "path": "theories/DIM2_D_group/DIM2_Abstract_Grade.thy",
+    "line": 22,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Abstract_Grade.ri_dim_mul_comm",
+    "path": "theories/DIM2_D_group/DIM2_Abstract_Grade.thy",
+    "line": 55,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_abstract_grade_action",
+    "path": "theories/DIM2_D_group/DIM2_Grade_Instances.thy",
+    "line": 52,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_abstract_grade_support",
+    "path": "theories/DIM2_D_group/DIM2_Grade_Instances.thy",
+    "line": 54,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_free_extension_unique_on",
+    "path": "theories/DIM2_D_group/DIM2_Free_Group.thy",
+    "line": 93,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_bij",
+    "path": "theories/DIM2_D_group/DIM2_Free_Group.thy",
+    "line": 142,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_mul",
+    "path": "theories/DIM2_D_group/DIM2_Free_Group.thy",
+    "line": 153,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_inv",
+    "path": "theories/DIM2_D_group/DIM2_Free_Group.thy",
+    "line": 155,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_empty_carrier_iso",
+    "path": "theories/DIM2_D_group/DIM2_Free_Group.thy",
+    "line": 232,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_empty_kind_all",
+    "path": "theories/DIM2_D_group/DIM2_Grade_Instances.thy",
+    "line": 49,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Resource_Checks.dim2_empty_finite_separation",
+    "path": "theories/DIM2_D_group/DIM2_Resource_Checks.thy",
+    "line": 30,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Input_FA_Checks.dim2_empty_input_fa",
+    "path": "theories/DIM2_D_group/DIM2_Input_FA_Checks.thy",
+    "line": 50,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Root_Completeness_Checks.dim2_empty_root_full_abstraction_explicit",
+    "path": "theories/DIM2_D_group/DIM2_Root_Completeness_Checks.thy",
+    "line": 36,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_typed_separation",
+    "path": "theories/DIM2_D_group/DIM2_Free_Grade_Checks.thy",
+    "line": 35,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_input_fa",
+    "path": "theories/DIM2_D_group/DIM2_Free_Grade_Checks.thy",
+    "line": 9,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_root_fa",
+    "path": "theories/DIM2_D_group/DIM2_Free_Grade_Checks.thy",
+    "line": 24,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Family_Transport.dim2_d_vector_nwss_equiv_transport",
+    "path": "theories/DIM2_D_group/DIM2_D_Family_Transport.thy",
+    "line": 118,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_proc_wf_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 143,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_proc_subst_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 153,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_red_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 179,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_lts_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 191,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_weak_equiv_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 218,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_nwss_equiv_iff",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 231,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_legacy_root_full_abstraction",
+    "path": "theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy",
+    "line": 256,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_pres_iso_self_tests",
+    "path": "theories/IF10/RI_IF10_Factors.thy",
+    "line": 10,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_supply_matching_transport",
+    "path": "theories/IF10/RI_IF10_Factors.thy",
+    "line": 60,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_vin_match_alpha_factored",
+    "path": "theories/IF10/RI_IF10_Factors.thy",
+    "line": 85,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_supplied_star_match",
+    "path": "theories/IF10/RI_IF10_Factors.thy",
+    "line": 148,
+    "session": "IF10"
+  }
+]

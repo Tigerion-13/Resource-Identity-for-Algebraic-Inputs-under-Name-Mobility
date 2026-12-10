@@ -1,0 +1,51 @@
+# Verification and trust scope
+
+## Source reconciliation
+
+The supplied local snapshot was safely extracted separately from its original archive. All three historical manifests match the fixed manifest hashes embedded in the IF10B verifier. All **608 entries** match their actual snapshot files (554 R16, 26 R5, 28 IF10-R3). The four supplied ROOT/factor hashes also match. See `verification/source_reconciliation.json` and `verification/frozen_sources.tsv`. The latter maps each of the 252 frozen theory/ROOT files to its historical revision, path and hash. The original historical manifests are preserved in the separate evidence archive, not substituted with new ones. Historical manifests cover files intentionally omitted from the release (including migration and development material), so use the new release manifest to verify the distributed subset.
+
+The actual ROOTs list 239 + 9 + 1 local theories. Every project import resolves in this set; the internal theory graph is acyclic. R5 includes two built oracle-check theories. The 184 additional `.thy` files found recursively under R16 are migration copies, not active ROOT theories. The old audit reported a static screen of 250 project theory sources, but the supplied logs do not contain its file-level enumeration. One separately loaded Draft audit theory in addition to the 249 main theories would explain 250; the actual recorded and axiom runs each load a different Draft theory, and the diagnostics directory also has a third commands-only theory. This cannot establish the identity of the earlier 250th source. This release explicitly distinguishes 249 built project theories from three optional diagnostic theories and two diagnostic ML files. No external project-owned files are referenced by the main theories/ROOTs; the two diagnostic ML_file references are included.
+
+## Historical author-run builds
+
+Supplied `version.log` files say Isabelle2026. The recorded run and the axiom run both show successful completion of HOL, Nominal2, DIM2_D_group, IF9C_R16 and IF10. Before/after checks say PASS for each source revision, and the current snapshot independently matches the historical verifier's anchored manifest digests. The recorded Draft completes; the axiom Draft ends FAILED with an explicit unresolved-evidence error. The ROOT settings specify `quick_and_dirty=false`, `threads=2`, `parallel_proofs=0`. The supplied runner also passes these settings and `condition_proofs=true`; its axioms mode sets `record_proofs=2`, confirmed by the proof-level marker in the axiom log. The recorded mode does not explicitly set level 2. The logs do not include literal shell invocations or numeric process exit statuses; completion/failure markers, not invented exit codes, support these conclusions. Historical logs establish kernel-checked formal statements under the reported environment, not a new execution by the release assembler. Exact complete AFP source identity is not certified.
+
+## Retained proof dependency and selected oracle audit
+
+Independent parsing of the supplied TSV yields 109 groups, 151 root entries, 74,895 retained nodes, 638,625 distinct edges and 75,046 total vertices including roots. Every endpoint resolves, every vertex is reachable from a root, and the full graph admits a topological ordering. The final marker is present. The target groups match the supplied diagnostic target list. Every root has an oracle count of zero from `Thm_Deps.all_oracles`; this is a selected-root transitive oracle audit, not a blanket claim about all facts in all sessions. A fact group can contain multiple facts, and roots can be aliases or repeated statements. Anonymous retained nodes are not counts of mathematical theorems. The retained graph is neither a minimal dependency graph nor a complete proof-term graph. Absence of a retained edge is not evidence of independence.
+
+## Axiom inventory: recorded proof terms
+
+Independent parsing found 245,995 PAxm memberships, 2,803 distinct resolved declaration names, and 7,088 declarations in the inventory. Every PAxm name appears in that inventory; each root's reported counts reconcile with individual records. All 151 root keys match the recorded audit. MinProof count is zero in the reported traversal. Positive control `HOL.refl` returned 1 axiom and 0 missing terms. The proof-level marker is 2.
+
+| Shape classification | Project | Nominal2 | Other (Pure/HOL etc.) | Total |
+|---|---:|---:|---:|---:|
+| Definition-shaped | 1305 | 129 | 1130 | 2564 |
+| Type arity | 71 | 8 | 34 | 113 |
+| Type-definition primitive | 71 | 8 | 27 | 106 |
+| Foundational rules/axioms | 0 | 0 | 20 | 20 |
+
+This is an explicitly heuristic declaration-name classification (not a normalized proposition equality check): 20 named foundational rules/axioms; arity names matching `arity_type_` or `fun_arity`; type-definition names containing `.type_definition_` except `Typedef.type_definition_def`; remaining names have definition-style suffixes (including `_raw` and `_dict`). The evidence list gives the declaration names and statement starts. Printed propositions can wrap differently across inventory and membership records; name resolution was checked, not a separate semantic equivalence of the rendered text. The 1,447 project declarations have definition/type-introduction shapes. This is not an independent proof that every declaration was introduced conservatively or that proof atoms are exhaustively tracked. Standard HOL axioms and logical rules remain dependencies.
+
+The automatic axiom result is **MANUAL_PROVENANCE_REVIEW_REQUIRED (142)**, not PASS. There are 287 PClass rows at 142 roots; in every row the final class name occurs in the displayed sort. This explains the particular unresolved flag, not a complete provenance certificate for all type-class derivations. The other nine roots also require PAxm provenance review according to the diagnostic status. The 142 are not unproved mathematical theorems. No unresolved PAxm names or MinProof were reported. Kernel verification, oracle audit, PAxm extraction, declaration-name resolution, syntactic classification, independent conservativity certification and complete type-class tracking are distinct levels of evidence.
+
+## Static trust screen
+
+The assembly scanned all 249 main theories, three optional diagnostic theories and two optional ML files for `sorry`, `oops`, `axiomatization`, `axioms`, `oracle`, `Skip_Proof`, `cheat_tac`, `Thm.add_axiom`, `Thm.add_oracle` and `Theory.add_axiom`. The actual matched lines are in `verification/trust_screen.tsv`. Matches are explanatory prose, diagnostic strings, or the variable `axioms` holding the read-only theory inventory. Inline ML consists of selected-fact checks; the optional diagnostic ML traverses proof data, queries axioms and writes evidence. No listed explicit proof-bypass command or direct axiom/oracle creation API was detected. This is a lexical screen and review of the matches, not a full Isabelle parser or comprehensive ML security certification; indirect mechanisms and generated definitions require a different audit. Do not infer absence of all axioms from this screen.
+
+## Reproduce the optional audits
+
+The IF10B diagnostic sources are preserved and separate from the main sessions. First verify the distribution and build it. Then from the release root:
+
+```bash
+ISABELLE=/path/to/Isabelle2026/bin/isabelle AFP_DIR=/path/to/AFP2026/thys bash verification/audit.sh recorded
+ISABELLE=/path/to/Isabelle2026/bin/isabelle AFP_DIR=/path/to/AFP2026/thys bash verification/audit.sh axioms
+```
+
+The second command is expected to return a nonzero status if the same unresolved PClass evidence is encountered. Do not treat that as a failure of the three completed parent sessions, nor suppress it. Use the `commands` mode for standard Isabelle diagnostics. Proof recording can rebuild parents; consult build logs and actual recording settings. The changed distribution runner has only been shell/static tested, not executed in Isabelle here. No new mathematical proof was introduced.
+
+## Evidence privacy and final build
+
+Small log excerpts and the aggregate audit summary are distributed here. The companion archive contains full retained TSV, axiom log and related logs, original historical manifests, input archive digests, raw-vs-distributed log hashes, and classification list. Local home/temp path prefixes were redacted in copies; unchanged files keep the same raw/distributed hashes. The original uploaded logs remain unchanged. Excerpts are explicitly not raw originals. A targeted privacy screen found no private path in the frozen theory/diagnostic sources. No private correspondence or reviewer material is included.
+
+The author clean-built the extracted RELEASE1 candidate on 10 December 2026. The saved log explicitly cleans and completes DIM2_D_group, IF9C_R16 and IF10; their logged local theory names match all 249 distributed theories. Isabelle2026, exit codes 0/0, and the post-build distribution/frozen-source check PASS are recorded. Total elapsed time was 4m13s (CPU 5m10s). Parent heaps were reused; FinFun and Nominal2 appear in the resolved session list. The original candidate ZIP SHA-256 is `c5c59ffc50b849b70c210b914a9a83341d14637f0b9c7366008b346b6a25f193`; the user reports executing that candidate, but the log itself does not embed its archive digest, literal command line, or separate pre-build transcript. The unchanged runner specifies `quick_and_dirty=false` and performs pre/post checks. The final-build evidence is in `verification/logs/final-build/` and `verification/final_build_record.json`, with original and redacted file hashes. The final repack changes documentation and evidence only; all 252 frozen source files, diagnostic code and build scripts remain byte-identical. Isabelle is not installed in the assembly environment and this repacked ZIP has not itself been executed. The author supplied 25 Nominal2 and four FinFun file fingerprints; exact AFP revision and independent comparison to local AFP bytes remain unavailable. The remaining publication gate is author confirmation of the scope of the retained license. A complete independent paper/formalization correspondence or reconstruction of the evolving paper proofs is outside this release. No acceptance, artifact evaluation or independent external reproduction is claimed.

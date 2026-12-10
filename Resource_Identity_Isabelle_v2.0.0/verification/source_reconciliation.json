@@ -1,0 +1,933 @@
+{
+  "historical": [
+    {
+      "revision": "R16",
+      "manifest_sha256": "66fff255d24c61a6d7e7317db2446516e1623aaaae39743a7fbd0e8f77894c29",
+      "entries": 554,
+      "matches": 554,
+      "root_sha256": "71716ab678d5191ec6ff8ef93b7b3c0fcddb67ce8cbfe8dd010806b13f90e333"
+    },
+    {
+      "revision": "R5",
+      "manifest_sha256": "21f0f0b9a085fdf245898b7e2fdfabf6839b3be220d6d1b149a6a7dd73ad6d54",
+      "entries": 26,
+      "matches": 26,
+      "root_sha256": "9c53b2acb5681b1c2a942e7c0f603a40d0b62d692611190e3a04d517527e1f1a"
+    },
+    {
+      "revision": "IF10-R3",
+      "manifest_sha256": "da84f105b08f70ae5db6909edb3e5fba26eb67e9da491fc9fb14120896490cb0",
+      "entries": 28,
+      "matches": 28,
+      "root_sha256": "262bf8942936a97b15a45fd23fdc9b2000b5bd87c5b10a0524fd7fec81c91bd5"
+    }
+  ],
+  "root_counts": {
+    "DIM2_D_group": 239,
+    "IF9C_R16": 9,
+    "IF10": 1
+  },
+  "external_imports": [
+    "HOL-Computational_Algebra.Polynomial",
+    "HOL-Library.Multiset",
+    "HOL.Real",
+    "Main",
+    "Nominal2.Nominal2"
+  ],
+  "theory_imports": {
+    "DIM2_Abstract_Grade": [
+      "Main"
+    ],
+    "DIM2_Causal_VSync_Checks": [
+      "DIM2_Seal_Causal_Checks",
+      "RI_Causal_Actual_VSync"
+    ],
+    "DIM2_D_Algebra_Transport": [
+      "DIM2_Free_Group"
+    ],
+    "DIM2_D_Distinct_Checks": [
+      "DIM2_D_Distinct_NWSS"
+    ],
+    "DIM2_D_Distinct_NWSS": [
+      "DIM2_D_Distinct_Operational"
+    ],
+    "DIM2_D_Distinct_Operational": [
+      "DIM2_D_Distinct_Static"
+    ],
+    "DIM2_D_Distinct_Static": [
+      "DIM2_D_Distinct_Syntax"
+    ],
+    "DIM2_D_Distinct_Syntax": [
+      "DIM2_D_Transport_Checks"
+    ],
+    "DIM2_D_Family_Transport": [
+      "DIM2_D_NWSS_Replay",
+      "DIM2_Free_Grade_Checks"
+    ],
+    "DIM2_D_NWSS_Replay": [
+      "DIM2_D_Nominal_Replay",
+      "RI_Root_NWSS"
+    ],
+    "DIM2_D_Nominal_Replay": [
+      "DIM2_D_Operational_Replay",
+      "RI_Demand_Challenge"
+    ],
+    "DIM2_D_Operational_Replay": [
+      "DIM2_D_Static_Replay",
+      "RI_Demand_Completion"
+    ],
+    "DIM2_D_Static_Replay": [
+      "DIM2_D_Algebra_Transport",
+      "RI_Process_Substitution_Typing"
+    ],
+    "DIM2_D_Transport_Checks": [
+      "DIM2_D_Family_Transport"
+    ],
+    "DIM2_Free_Grade_Checks": [
+      "DIM2_Free_Group",
+      "DIM2_Root_Completeness_Checks"
+    ],
+    "DIM2_Free_Group": [
+      "DIM2_Restricted_Vectors",
+      "DIM2_Grade_Instances"
+    ],
+    "DIM2_Functional_Substitution_Checks": [
+      "DIM2_Process_Substitution_Checks",
+      "RI_Process_Strengthening"
+    ],
+    "DIM2_Grade_Instances": [
+      "RI_Nominal_Static"
+    ],
+    "DIM2_Input_FA_Checks": [
+      "DIM2_Reduction_Checks",
+      "RI_Input_Full_Abstraction",
+      "RI_Regression_Test_Matching_Recovery",
+      "RI_Regression_One_Shot_Adequacy",
+      "RI_Regression_Sync_Derivative_Congruence",
+      "RI_Regression_Marked_Replacement_Family",
+      "RI_Regression_Marked_SC_Transport",
+      "RI_Regression_Marked_Primitive_Transport",
+      "RI_Regression_Input_Full_Abstraction"
+    ],
+    "DIM2_Labelled_Checks": [
+      "DIM2_Input_FA_Checks",
+      "RI_Boundary_Record_Decomposition",
+      "RI_Regression_LTS_Introduction"
+    ],
+    "DIM2_NWSS_Checks": [
+      "DIM2_Nominal_Checks",
+      "RI_NWSS_Promotion_Closure"
+    ],
+    "DIM2_Nominal_Checks": [
+      "DIM2_Labelled_Checks",
+      "RI_Demand_Challenge"
+    ],
+    "DIM2_Old_Vectors": [
+      "RI_Atoms"
+    ],
+    "DIM2_Process_Substitution_Checks": [
+      "DIM2_Static_Checks",
+      "RI_Process_Substitution_Typing"
+    ],
+    "DIM2_Reduction_Checks": [
+      "DIM2_Resource_Checks",
+      "RI_Integer_Test_Payload",
+      "RI_Regression_Reduction_Exposure"
+    ],
+    "DIM2_Resource_Checks": [
+      "DIM2_Functional_Substitution_Checks",
+      "RI_Presentation_Mobility",
+      "RI_Regression_Typed_Aggregation",
+      "RI_Regression_Integer_Test_Payload"
+    ],
+    "DIM2_Restricted_Vectors": [
+      "RI_Dimension_Correspondence"
+    ],
+    "DIM2_Root_Completeness_Checks": [
+      "DIM2_Root_Soundness_Checks",
+      "RI_Root_Full_Abstraction"
+    ],
+    "DIM2_Root_Soundness_Checks": [
+      "DIM2_Causal_VSync_Checks",
+      "RI_Root_Soundness_Complete"
+    ],
+    "DIM2_Seal_Causal_Checks": [
+      "DIM2_NWSS_Checks",
+      "RI_Causal_Parallel_Mixed"
+    ],
+    "DIM2_Static_Checks": [
+      "DIM2_Grade_Instances",
+      "RI_Static_Typing",
+      "RI_Nominal_Static",
+      "RI_Process_Syntax"
+    ],
+    "RI_Atoms": [
+      "Nominal2.Nominal2"
+    ],
+    "RI_Bound_Output_Exposure_Converse": [
+      "RI_NWSS_Seal_Foreign_Residual"
+    ],
+    "RI_Boundary_Cut_Lifting": [
+      "RI_Boundary_Public_Lookup"
+    ],
+    "RI_Boundary_Demand_Semantics": [
+      "RI_Boundary_Cut_Lifting"
+    ],
+    "RI_Boundary_Prescribed_Matching": [
+      "RI_Demand_Completion"
+    ],
+    "RI_Boundary_Provider_Positions": [
+      "RI_Boundary_Prescribed_Matching"
+    ],
+    "RI_Boundary_Public_Lookup": [
+      "RI_Boundary_Provider_Positions"
+    ],
+    "RI_Boundary_Record_Decomposition": [
+      "RI_Boundary_Routed_VSync"
+    ],
+    "RI_Boundary_Routed_VSync": [
+      "RI_Boundary_Demand_Semantics"
+    ],
+    "RI_Canonical_Resources": [
+      "RI_Input_Mobility"
+    ],
+    "RI_Causal_Actual_VSync": [
+      "RI_Causal_Routed_Recombination"
+    ],
+    "RI_Causal_All_Cut": [
+      "RI_Causal_Indexed_External",
+      "RI_Causal_Routed_Partition"
+    ],
+    "RI_Causal_All_Residual_Generators": [
+      "RI_Causal_All_Cut"
+    ],
+    "RI_Causal_Budget_One_Tau": [
+      "RI_Causal_Tau_One_Layer",
+      "RI_Causal_Parallel_Mixed"
+    ],
+    "RI_Causal_Closure_Complete": [
+      "RI_Causal_Fresh_Challenge_Absorption"
+    ],
+    "RI_Causal_Colour_Context": [
+      "RI_Causal_Leaf_Owners"
+    ],
+    "RI_Causal_Complete_Tau": [
+      "RI_Causal_Private_Close"
+    ],
+    "RI_Causal_Context_Erasure": [
+      "RI_Causal_All_Residual_Generators"
+    ],
+    "RI_Causal_Cross_Provider_Packet": [
+      "RI_Causal_Routed_Partition",
+      "RI_Owner_SC_Transport"
+    ],
+    "RI_Causal_Fresh_Challenge_Absorption": [
+      "RI_Causal_Budget_One_Tau"
+    ],
+    "RI_Causal_Indexed_External": [
+      "RI_Causal_Cross_Provider_Packet",
+      "RI_Boundary_Demand_Semantics",
+      "RI_Boundary_Prescribed_Matching"
+    ],
+    "RI_Causal_Joint_VSync": [
+      "RI_Causal_Receiver_Cuts"
+    ],
+    "RI_Causal_Leaf_Owners": [
+      "RI_Causal_Context_Erasure"
+    ],
+    "RI_Causal_Parallel_Cuts": [
+      "RI_Causal_Parallel_Mixed"
+    ],
+    "RI_Causal_Parallel_Mixed": [
+      "RI_NWSS_Finite_Unary"
+    ],
+    "RI_Causal_Private_Close": [
+      "RI_Causal_Private_Tau_Coverage"
+    ],
+    "RI_Causal_Private_Tau_Coverage": [
+      "RI_Causal_Public_NCom_Matching"
+    ],
+    "RI_Causal_Public_NCom_Matching": [
+      "RI_Causal_Tau_Coverage"
+    ],
+    "RI_Causal_Public_Packet": [
+      "RI_Causal_Parallel_Cuts"
+    ],
+    "RI_Causal_Receiver_Cuts": [
+      "RI_Causal_Public_Packet"
+    ],
+    "RI_Causal_Routed_Partition": [
+      "RI_Causal_Joint_VSync"
+    ],
+    "RI_Causal_Routed_Recombination": [
+      "RI_Causal_Colour_Context"
+    ],
+    "RI_Causal_Tau_Cases": [
+      "RI_Causal_Actual_VSync"
+    ],
+    "RI_Causal_Tau_Coverage": [
+      "RI_Causal_Tau_Cases",
+      "RI_NWSS_Seal_Out_Field"
+    ],
+    "RI_Causal_Tau_One_Layer": [
+      "RI_Causal_Complete_Tau",
+      "RI_NWSS_Finite_Unary"
+    ],
+    "RI_Completion_Acquired_Value": [
+      "RI_Completion_Acquisition_Record",
+      "RI_Completion_Leaf_Output_Path"
+    ],
+    "RI_Completion_Acquisition_Record": [
+      "RI_Completion_Packet_Record"
+    ],
+    "RI_Completion_Bilateral_Terminal": [
+      "RI_Completion_Selected_Path"
+    ],
+    "RI_Completion_Bound_Field": [
+      "RI_Completion_Name_Field",
+      "RI_Completion_Output_Terminal_Assembly",
+      "RI_NWSS_Seal_BOut_Field"
+    ],
+    "RI_Completion_Guard_Phase": [
+      "RI_Completion_Selected_Path",
+      "RI_Guard_Prefix_Image"
+    ],
+    "RI_Completion_Input_Fields": [
+      "RI_Pack_Restoring_Plan",
+      "RI_Pack_Actual_Discharge"
+    ],
+    "RI_Completion_Leaf_Output": [
+      "RI_Completion_Selected_Value",
+      "RI_Discharge_Beta_Value_Residual"
+    ],
+    "RI_Completion_Leaf_Output_Path": [
+      "RI_Completion_Leaf_Output"
+    ],
+    "RI_Completion_Name_Field": [
+      "RI_Completion_Name_Reflection"
+    ],
+    "RI_Completion_Name_Reflection": [
+      "RI_Completion_Value_Field",
+      "RI_Discharge_Beta_Admin",
+      "RI_Causal_Closure_Complete"
+    ],
+    "RI_Completion_Output_Terminal_Assembly": [
+      "RI_Completion_Bilateral_Terminal"
+    ],
+    "RI_Completion_Owner_Trace": [
+      "RI_Completion_Packet_Record",
+      "RI_Causal_Cross_Provider_Packet"
+    ],
+    "RI_Completion_Packet_Record": [
+      "RI_Completion_Record_Phases",
+      "RI_Completion_Guard_Phase",
+      "RI_Completion_Input_Fields"
+    ],
+    "RI_Completion_Record_Phases": [
+      "RI_Completion_Selected_Path"
+    ],
+    "RI_Completion_Selected_Path": [
+      "RI_Completion_Input_Fields",
+      "RI_One_Shot_Test_Matching",
+      "RI_Control_Head_Reduction"
+    ],
+    "RI_Completion_Selected_Value": [
+      "RI_Completion_Selected_Path",
+      "RI_Causal_Actual_VSync",
+      "RI_Causal_Closure_Complete"
+    ],
+    "RI_Completion_Value_Field": [
+      "RI_Completion_Owner_Trace",
+      "RI_Completion_Acquired_Value"
+    ],
+    "RI_Config_Graph_Lifting": [
+      "RI_Demand_Residual_Lifting"
+    ],
+    "RI_Control_Head_Reduction": [
+      "RI_Value_Prefix_Compatibility"
+    ],
+    "RI_Demand_Alpha_Discharge": [
+      "RI_Name_Residual",
+      "RI_Handle_Residual"
+    ],
+    "RI_Demand_Challenge": [
+      "RI_Fresh_Name_Substitution"
+    ],
+    "RI_Demand_Completion": [
+      "RI_Process_Residual_Alpha"
+    ],
+    "RI_Demand_LTS_Weakening": [
+      "RI_NWSS_Seal_Tau_Field"
+    ],
+    "RI_Demand_Residual_Lifting": [
+      "RI_Demand_Alpha_Discharge"
+    ],
+    "RI_Dimension_Correspondence": [
+      "RI_Dimension_Syntax"
+    ],
+    "RI_Dimension_Syntax": [
+      "DIM2_Old_Vectors"
+    ],
+    "RI_Dimensions": [
+      "RI_Atoms",
+      "DIM2_Abstract_Grade"
+    ],
+    "RI_Discharge_Beta_Admin": [
+      "RI_Discharge_Beta_Candidate"
+    ],
+    "RI_Discharge_Beta_Candidate": [
+      "RI_Discharge_Beta_Name_Residual",
+      "RI_Discharge_Delay_NWSS"
+    ],
+    "RI_Discharge_Beta_Isolation": [
+      "RI_Discharge_Beta_Reduction",
+      "RI_Name_Receive_Exact",
+      "RI_Causal_Cross_Provider_Packet",
+      "RI_Causal_Public_NCom_Matching"
+    ],
+    "RI_Discharge_Beta_Name_Residual": [
+      "RI_Discharge_Beta_Isolation",
+      "RI_Pack_Acquisition_Outer",
+      "RI_NWSS_Seal_Tau_Field"
+    ],
+    "RI_Discharge_Beta_Reduction": [
+      "RI_Root_Soundness_Complete",
+      "RI_Pack_Actual_Discharge"
+    ],
+    "RI_Discharge_Beta_Value_Residual": [
+      "RI_Discharge_Beta_Candidate",
+      "RI_Causal_Actual_VSync",
+      "RI_Value_Prefix_Mon"
+    ],
+    "RI_Discharge_Complete": [
+      "RI_Discharge_Beta_Admin",
+      "RI_Discharge_Beta_Value_Residual",
+      "RI_Pack_Discharge_Proof"
+    ],
+    "RI_Discharge_Delay_NWSS": [
+      "RI_Discharge_Beta_Reduction",
+      "RI_NWSS_Promotion_Closure",
+      "RI_Causal_Tau_Coverage"
+    ],
+    "RI_Finite_Test_Separation": [
+      "RI_Presentation_Tests"
+    ],
+    "RI_Fixed_Sync_Transport": [
+      "RI_Presentation_Mobility",
+      "RI_One_Shot_Adequacy"
+    ],
+    "RI_Fresh_Name_Substitution": [
+      "RI_Semantic_Weak_BOut"
+    ],
+    "RI_Guard_Prefix_Image": [
+      "RI_Control_Head_Reduction"
+    ],
+    "RI_Guard_Semantics": [
+      "RI_Guard_Syntax"
+    ],
+    "RI_Guard_Syntax": [
+      "RI_Nominal_Static"
+    ],
+    "RI_Guard_Transport": [
+      "RI_Guard_Semantics"
+    ],
+    "RI_Handle_Residual": [
+      "RI_Residual_Coordinates"
+    ],
+    "RI_Handle_Residual_World": [
+      "RI_Residual_World_Extension"
+    ],
+    "RI_Handle_Restriction": [
+      "RI_Semantic_Demand_Orbit"
+    ],
+    "RI_Handle_Worlds": [
+      "RI_Boundary_Record_Decomposition"
+    ],
+    "RI_Input_Full_Abstraction": [
+      "RI_Uniform_Input_Equivalence",
+      "RI_One_Shot_Adequacy"
+    ],
+    "RI_Input_Mobility": [
+      "RI_Input_Roles"
+    ],
+    "RI_Input_Roles": [
+      "RI_Atoms",
+      "RI_Resource_Core"
+    ],
+    "RI_Integer_Grid": [
+      "RI_Poly_Evaluation",
+      "HOL-Computational_Algebra.Polynomial"
+    ],
+    "RI_Integer_Test_Data": [
+      "RI_Finite_Test_Separation",
+      "RI_Typed_Aggregation"
+    ],
+    "RI_Integer_Test_Payload": [
+      "RI_Integer_Test_Data",
+      "RI_Weak_Contextual_Equivalence"
+    ],
+    "RI_LTS_Introduction": [
+      "RI_Process_LTS"
+    ],
+    "RI_Marked_Primitive_Transport": [
+      "RI_Marked_Substitution"
+    ],
+    "RI_Marked_Replacement_Closure": [
+      "RI_Marked_SC_Transport",
+      "RI_Marked_Primitive_Transport"
+    ],
+    "RI_Marked_SC_Transport": [
+      "RI_Marked_Substitution"
+    ],
+    "RI_Marked_Substitution": [
+      "RI_Sync_Derivative_Congruence",
+      "RI_Public_Input_SC",
+      "RI_Weak_Contextual_Equivalence"
+    ],
+    "RI_NWSS_Barb_Preservation": [
+      "RI_Name_Challenge_Completion"
+    ],
+    "RI_NWSS_Clauses": [
+      "RI_Demand_Challenge"
+    ],
+    "RI_NWSS_Composition": [
+      "RI_Causal_Closure_Complete"
+    ],
+    "RI_NWSS_Finite_Unary": [
+      "RI_NWSS_Seal_Closure",
+      "RI_NWSS_Promotion_Closure"
+    ],
+    "RI_NWSS_Greatest": [
+      "RI_NWSS_Clauses"
+    ],
+    "RI_NWSS_Promotion_Closure": [
+      "RI_NWSS_Promotion_Seven_Fields"
+    ],
+    "RI_NWSS_Promotion_Seven_Fields": [
+      "RI_NWSS_Barb_Preservation"
+    ],
+    "RI_NWSS_Seal_BOut_Field": [
+      "RI_Owner_SC_Transport"
+    ],
+    "RI_NWSS_Seal_Closure": [
+      "RI_NWSS_Seal_NIn_Field"
+    ],
+    "RI_NWSS_Seal_Foreign_Residual": [
+      "RI_NWSS_Promotion_Closure"
+    ],
+    "RI_NWSS_Seal_NIn_Field": [
+      "RI_Seal_Semantic_NIn_Inversion"
+    ],
+    "RI_NWSS_Seal_Out_Field": [
+      "RI_NWSS_Seal_BOut_Field"
+    ],
+    "RI_NWSS_Seal_Tau_Field": [
+      "RI_NWSS_Seal_Out_Field"
+    ],
+    "RI_NWSS_Seal_VIn_Field": [
+      "RI_Demand_LTS_Weakening"
+    ],
+    "RI_NWSS_Tau_Matching": [
+      "RI_NWSS_Greatest"
+    ],
+    "RI_Name_Challenge_Completion": [
+      "RI_NWSS_Tau_Matching"
+    ],
+    "RI_Name_Prefix_Compatibility": [
+      "RI_Root_Finite_Promotion"
+    ],
+    "RI_Name_Receive_Exact": [
+      "RI_Pack_Acquisition_Outer"
+    ],
+    "RI_Name_Residual": [
+      "RI_Residual_Coordinates"
+    ],
+    "RI_Name_Residual_World": [
+      "RI_Residual_World_Extension"
+    ],
+    "RI_Nominal_Static": [
+      "RI_Value_Equality"
+    ],
+    "RI_One_Shot_Adequacy": [
+      "RI_Receiver_Pre_SC"
+    ],
+    "RI_One_Shot_Test_Exposure": [
+      "RI_Public_Input_SC"
+    ],
+    "RI_One_Shot_Test_Matching": [
+      "RI_Integer_Test_Payload"
+    ],
+    "RI_Owner_SC_Compatible_Transport": [
+      "RI_Bound_Output_Exposure_Converse"
+    ],
+    "RI_Owner_SC_Transport": [
+      "RI_Owner_SC_Compatible_Transport"
+    ],
+    "RI_Pack_Acquisition_Outer": [
+      "RI_Pack_Actual_Discharge"
+    ],
+    "RI_Pack_Actual_Discharge": [
+      "RI_Pack_Tau"
+    ],
+    "RI_Pack_Candidate": [
+      "RI_Root_Soundness_Bridge"
+    ],
+    "RI_Pack_Discharge_Proof": [
+      "RI_Discharge_Beta_Candidate"
+    ],
+    "RI_Pack_Order": [
+      "RI_Root_Head_Inversion",
+      "RI_Weak_Contextual_Equivalence"
+    ],
+    "RI_Pack_Restoring_Plan": [
+      "RI_Name_Receive_Exact"
+    ],
+    "RI_Pack_Tau": [
+      "RI_Pack_Order"
+    ],
+    "RI_Poly_Evaluation": [
+      "RI_Poly_Expr"
+    ],
+    "RI_Poly_Expr": [
+      "RI_Atoms",
+      "HOL-Library.Multiset"
+    ],
+    "RI_Poly_Reflection": [
+      "RI_Integer_Grid",
+      "HOL.Real"
+    ],
+    "RI_Poly_Resource_Examples": [
+      "RI_Resource_Polynomial",
+      "RI_Resource_Examples"
+    ],
+    "RI_Presentation_Mobility": [
+      "RI_Presentation_Tests"
+    ],
+    "RI_Presentation_Tests": [
+      "RI_Value_Equality"
+    ],
+    "RI_Primitive_Reduction": [
+      "RI_SC_Strengthening",
+      "RI_Typed_Aggregation"
+    ],
+    "RI_Process_Actions": [
+      "RI_Input_Full_Abstraction"
+    ],
+    "RI_Process_LTS": [
+      "RI_Process_Actions"
+    ],
+    "RI_Process_Residual_Alpha": [
+      "RI_LTS_Introduction"
+    ],
+    "RI_Process_Scope": [
+      "RI_Process_Typing"
+    ],
+    "RI_Process_Strengthening": [
+      "RI_Static_Strengthening"
+    ],
+    "RI_Process_Substitution_Typing": [
+      "RI_Process_Scope"
+    ],
+    "RI_Process_Syntax": [
+      "RI_Guard_Transport"
+    ],
+    "RI_Process_Typing": [
+      "RI_Process_Syntax"
+    ],
+    "RI_Promotion_Binding_Lifting": [
+      "RI_Promotion_Name_Residual",
+      "RI_Promotion_Handle_Residual"
+    ],
+    "RI_Promotion_Binding_Square": [
+      "RI_Supplied_Demand_World_Completion",
+      "RI_Residual_World_Extension"
+    ],
+    "RI_Promotion_Handle_Residual": [
+      "RI_Promotion_Binding_Square"
+    ],
+    "RI_Promotion_NB": [
+      "RI_Public_Discharge_Alpha"
+    ],
+    "RI_Promotion_Name_Residual": [
+      "RI_Promotion_Binding_Square"
+    ],
+    "RI_Public_Discharge_Alpha": [
+      "RI_Config_Graph_Lifting"
+    ],
+    "RI_Public_Input_SC": [
+      "RI_One_Shot_Test_Matching"
+    ],
+    "RI_Receiver_Pre_SC": [
+      "RI_Test_Suffix_Reflection"
+    ],
+    "RI_Reduction": [
+      "RI_Primitive_Reduction"
+    ],
+    "RI_Reduction_Exposure": [
+      "RI_Reduction"
+    ],
+    "RI_Reduction_Transport": [
+      "RI_Reduction_Exposure"
+    ],
+    "RI_Regression_Actual_Test_Aggregate": [
+      "RI_One_Shot_Test_Exposure"
+    ],
+    "RI_Regression_Fixed_Sync_Transport": [
+      "RI_Fixed_Sync_Transport",
+      "RI_Resource_Examples"
+    ],
+    "RI_Regression_Input_Full_Abstraction": [
+      "RI_Input_Full_Abstraction",
+      "RI_Regression_Fixed_Sync_Transport"
+    ],
+    "RI_Regression_Integer_Test_Payload": [
+      "RI_Integer_Test_Data",
+      "RI_Poly_Resource_Examples"
+    ],
+    "RI_Regression_LTS_Introduction": [
+      "RI_LTS_Introduction",
+      "RI_Resource_Examples"
+    ],
+    "RI_Regression_Marked_Primitive_Transport": [
+      "RI_Marked_Primitive_Transport",
+      "RI_Regression_Fixed_Sync_Transport"
+    ],
+    "RI_Regression_Marked_Replacement_Family": [
+      "RI_Marked_Replacement_Closure",
+      "RI_Regression_Fixed_Sync_Transport"
+    ],
+    "RI_Regression_Marked_SC_Transport": [
+      "RI_Marked_SC_Transport",
+      "RI_Regression_Fixed_Sync_Transport"
+    ],
+    "RI_Regression_One_Shot_Adequacy": [
+      "RI_One_Shot_Adequacy",
+      "RI_Regression_Receiver_Suffix_Reflection",
+      "RI_Regression_Integer_Test_Payload",
+      "DIM2_Grade_Instances"
+    ],
+    "RI_Regression_Process_Substitution_Typing": [
+      "RI_Process_Substitution_Typing",
+      "DIM2_Grade_Instances"
+    ],
+    "RI_Regression_Receiver_Suffix_Reflection": [
+      "RI_Test_Suffix_Reflection",
+      "RI_Regression_Actual_Test_Aggregate"
+    ],
+    "RI_Regression_Reduction": [
+      "RI_Reduction",
+      "RI_Regression_SC_Substitution",
+      "RI_Resource_Examples",
+      "RI_Regression_Typed_Aggregation"
+    ],
+    "RI_Regression_Reduction_Exposure": [
+      "RI_Reduction_Exposure",
+      "RI_Regression_Reduction"
+    ],
+    "RI_Regression_SC_Substitution": [
+      "RI_SC_Substitution",
+      "RI_Regression_SC_Transport"
+    ],
+    "RI_Regression_SC_Transport": [
+      "RI_SC_Transport",
+      "RI_Regression_Substitution_Function"
+    ],
+    "RI_Regression_Substitution_Function": [
+      "RI_Substitution_Composition_Properties",
+      "RI_Regression_Substitution_Functionality"
+    ],
+    "RI_Regression_Substitution_Functionality": [
+      "RI_Substitution_Properties",
+      "RI_Regression_Process_Substitution_Typing"
+    ],
+    "RI_Regression_Sync_Derivative_Congruence": [
+      "RI_Sync_Derivative_Congruence"
+    ],
+    "RI_Regression_Test_Matching_Recovery": [
+      "RI_One_Shot_Test_Matching",
+      "RI_Regression_Integer_Test_Payload",
+      "DIM2_Grade_Instances"
+    ],
+    "RI_Regression_Typed_Aggregation": [
+      "RI_Typed_Aggregation",
+      "RI_Poly_Resource_Examples"
+    ],
+    "RI_Replication_Compatibility": [
+      "RI_Replication_Tau"
+    ],
+    "RI_Replication_Tau": [
+      "RI_Guard_Prefix_Image"
+    ],
+    "RI_Residual_Coordinates": [
+      "RI_World_Demand_Action"
+    ],
+    "RI_Residual_World_Extension": [
+      "RI_Promotion_NB"
+    ],
+    "RI_Resource_Core": [
+      "Main"
+    ],
+    "RI_Resource_Examples": [
+      "RI_Canonical_Resources"
+    ],
+    "RI_Resource_Polynomial": [
+      "RI_Canonical_Resources",
+      "RI_Poly_Expr",
+      "HOL.Real"
+    ],
+    "RI_Root_Finite_Promotion": [
+      "RI_Pack_Restoring_Plan"
+    ],
+    "RI_Root_Full_Abstraction": [
+      "RI_Root_Soundness_Complete",
+      "RI_Pack_Tau",
+      "RI_Pack_Order",
+      "RI_Discharge_Complete",
+      "RI_Completion_Input_Fields",
+      "RI_Completion_Bound_Field"
+    ],
+    "RI_Root_Head_Inversion": [
+      "RI_Pack_Candidate"
+    ],
+    "RI_Root_NWSS": [
+      "RI_NWSS_Composition",
+      "RI_NWSS_Barb_Preservation",
+      "RI_Weak_Contextual_Equivalence"
+    ],
+    "RI_Root_Soundness_Bridge": [
+      "RI_Root_NWSS"
+    ],
+    "RI_Root_Soundness_Complete": [
+      "RI_Replication_Compatibility",
+      "RI_Root_Soundness_Conditional"
+    ],
+    "RI_Root_Soundness_Conditional": [
+      "RI_Replication_Tau"
+    ],
+    "RI_SC_Strengthening": [
+      "RI_SC_Substitution"
+    ],
+    "RI_SC_Substitution": [
+      "RI_SC_Transport"
+    ],
+    "RI_SC_Transport": [
+      "RI_Structural_Congruence"
+    ],
+    "RI_Seal_Semantic_NIn_Inversion": [
+      "RI_NWSS_Seal_VIn_Field"
+    ],
+    "RI_Semantic_Demand_Orbit": [
+      "RI_Handle_Worlds"
+    ],
+    "RI_Semantic_Weak_BOut": [
+      "RI_Promotion_Binding_Lifting",
+      "RI_Weak_Contextual_Equivalence"
+    ],
+    "RI_Static_Strengthening": [
+      "RI_Substitution_Composition_Properties"
+    ],
+    "RI_Static_Typing": [
+      "RI_Dimensions",
+      "RI_Resource_Polynomial",
+      "RI_Poly_Evaluation"
+    ],
+    "RI_Structural_Congruence": [
+      "RI_Process_Strengthening"
+    ],
+    "RI_Substitution_Composition_Properties": [
+      "RI_Substitution_Properties"
+    ],
+    "RI_Substitution_Properties": [
+      "RI_Process_Substitution_Typing"
+    ],
+    "RI_Supplied_Demand_World_Completion": [
+      "RI_Name_Residual_World",
+      "RI_Handle_Residual_World"
+    ],
+    "RI_Sync_Derivative_Congruence": [
+      "RI_Value_Substitution_Congruence",
+      "RI_Fixed_Sync_Transport"
+    ],
+    "RI_Test_Suffix_Reflection": [
+      "RI_One_Shot_Test_Exposure"
+    ],
+    "RI_Typed_Aggregation": [
+      "RI_Static_Typing"
+    ],
+    "RI_Uniform_Input_Equivalence": [
+      "RI_Marked_Replacement_Closure"
+    ],
+    "RI_Value_Equality": [
+      "RI_Static_Typing",
+      "RI_Poly_Reflection"
+    ],
+    "RI_Value_Map_Equivalence": [
+      "RI_Static_Strengthening"
+    ],
+    "RI_Value_Prefix_Compatibility": [
+      "RI_Value_Prefix_Mon"
+    ],
+    "RI_Value_Prefix_Mon": [
+      "RI_Name_Prefix_Compatibility"
+    ],
+    "RI_Value_Substitution_Congruence": [
+      "RI_Value_Map_Equivalence",
+      "RI_SC_Substitution"
+    ],
+    "RI_Weak_Contextual_Equivalence": [
+      "RI_Reduction_Transport"
+    ],
+    "RI_World_Demand_Action": [
+      "RI_Handle_Restriction"
+    ],
+    "RI_IF9C_R16_Indexed": [
+      "DIM2_D_group.RI_Semantic_Demand_Orbit"
+    ],
+    "RI_IF9C_R16_Oracle": [
+      "RI_IF9C_R16_Paper_Interface"
+    ],
+    "RI_IF9C_R16_Paper_Interface": [
+      "DIM2_D_group.DIM2_Free_Grade_Checks",
+      "RI_IF9C_R16_Static",
+      "RI_IF9C_R16_Resource",
+      "RI_IF9C_R16_Indexed",
+      "RI_IF9C_R16_Test_Reindex",
+      "RI_IF9C_R16_Residuals",
+      "RI_IF9C_R16_Selected_Boundary"
+    ],
+    "RI_IF9C_R16_Residuals": [
+      "DIM2_D_group.RI_NWSS_Tau_Matching",
+      "DIM2_D_group.RI_Demand_Residual_Lifting"
+    ],
+    "RI_IF9C_R16_Resource": [
+      "DIM2_D_group.RI_Input_Full_Abstraction"
+    ],
+    "RI_IF9C_R16_Selected_Boundary": [
+      "DIM2_D_group.RI_Boundary_Record_Decomposition"
+    ],
+    "RI_IF9C_R16_Static": [
+      "DIM2_D_group.DIM2_Free_Group",
+      "DIM2_D_group.RI_Process_Typing"
+    ],
+    "RI_IF9C_R16_Test_Reindex": [
+      "DIM2_D_group.RI_Integer_Test_Data"
+    ],
+    "RI_IF9C_R16_Transport_Oracle": [
+      "DIM2_D_group.DIM2_D_Distinct_Checks"
+    ],
+    "RI_IF10_Factors": [
+      "IF9C_R16.RI_IF9C_R16_Paper_Interface"
+    ]
+  },
+  "internal_import_edges": 378,
+  "all_roots_explicit": true,
+  "local_import_dag": true,
+  "snapshot_regular_files": 1639,
+  "snapshot_duplicate_byte_groups": 340,
+  "snapshot_extra_byte_identical_copies": 405,
+  "snapshot_executable_files": 14,
+  "snapshot_executable_non_scripts": 0,
+  "snapshot_special_entries": 0,
+  "snapshot_duplicate_archive_paths": 0,
+  "prior_public_manifests_match": true
+}

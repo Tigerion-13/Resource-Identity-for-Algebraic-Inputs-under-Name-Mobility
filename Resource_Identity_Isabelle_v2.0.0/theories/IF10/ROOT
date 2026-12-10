@@ -1,0 +1,3 @@
+session IF10 = IF9C_R16 +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories RI_IF10_Factors

@@ -1,97 +1,65 @@
 # Resource Identity for Algebraic Inputs under Name Mobility
 
-An Isabelle/HOL formalization of the theory developed in
-*Resource Identity for Algebraic Inputs under Name Mobility*.
+**Isabelle/HOL Formalization — Version 2.0.0**
 
-**Author:** Taiga Sagi  
-Graduate School of Informatics, Nagoya University, Japan
+Taiga Sagi
 
-## Scope
+## Overview
 
-The formalization includes:
+This repository contains a machine-checked formalization
+of resource identity for algebraic inputs under name mobility.
 
-- Algebraic inputs and resource presentations
-- Occurrence and interface-sharing disciplines
-- Finite-test semantics and presentation isomorphism
-- Nominal syntax, capture-avoiding substitution, and non-injective name mobility
-- Structural congruence, reduction semantics, and operational adequacy
-- Strong and weak barbed congruences and finite input full abstraction
-- Labelled transition semantics, handle worlds, and nominal weak supplied bisimilarity (NWSS)
-- Root weak labelled full abstraction, including soundness and completeness
+The development establishes:
 
-## Main results
+- Finite separation (Theorem 1).
+- Finite-input full abstraction (Theorem 2).
+- Whole-process root full abstraction (Theorem 3).
+- Abstract abelian dimension algebra.
+- Free abelian and trivial-group instances.
+- Full-carrier transport between legacy and generalized semantics.
 
-| Paper result | Isabelle theory | Isabelle declaration |
-|---|---|---|
-| Theorem 1 (finite one-shot separation; typed form) | [RI_Integer_Test_Payload](RI_Integer_Test_Payload.thy) | `ri_typed_input_finite_separation` |
-| Operational adequacy | [RI_One_Shot_Adequacy](RI_One_Shot_Adequacy.thy) | `ri_one_shot_adequacy` |
-| Theorem 2 (finite input full abstraction) | [RI_Input_Full_Abstraction](RI_Input_Full_Abstraction.thy) | `ri_finite_input_full_abstraction` |
-| Theorem 3 (root weak labelled full abstraction) | [RI_Root_Full_Abstraction](RI_Root_Full_Abstraction.thy) | `ri_root_full_abstraction` |
+Version 2.0.0 contains 249 theories in three Isabelle sessions.
+The mathematical sources were successfully clean-built
+by the author using Isabelle2026 on 10 December 2026.
 
-The final theorem is:
+## Documentation
 
-```isabelle
-theorem ri_root_full_abstraction:
-  fixes G :: "'d::fs ri_nctx"
-  shows "ri_ewbc k G T P Q \<longleftrightarrow> ri_root_nwss k G T P Q"
-```
+- [Formalization overview](Resource_Identity_Isabelle_v2.0.0/README.md)
+- [Build instructions](Resource_Identity_Isabelle_v2.0.0/BUILD.md)
+- [Theorem index](Resource_Identity_Isabelle_v2.0.0/THEOREM_INDEX.md)
+- [Verification and limitations](Resource_Identity_Isabelle_v2.0.0/VERIFICATION.md)
+- [Changelog](Resource_Identity_Isabelle_v2.0.0/CHANGELOG.md)
+- [Isabelle theories](Resource_Identity_Isabelle_v2.0.0/theories/)
 
-The resource discipline `k` is arbitrary (`Occurrence` or `Sharing`).
-The root NWSS relation uses the empty handle world. The theorem has no
-additional Pack or constructor-compatibility assumption.
+## Downloads
 
-See [THEOREM_MAP.md](THEOREM_MAP.md) for the main declarations and the
-soundness and completeness components.
+- [Source distribution](release-assets/Resource_Identity_Isabelle_v2.0.0.zip)
+- [Verification evidence](release-assets/Resource_Identity_Isabelle_v2.0.0_Verification_Evidence.zip)
+- [SHA-256 checksums](release-assets/RELEASE_SHA256SUMS.txt)
 
-## Current release
+## Quick start
 
-Version 1.1.0 extends version 1.0.0 (which covered Theorems 1 and 2)
-through Theorem 3. The complete session contains 560 local Isabelle theories.
+Install Isabelle2026 and a compatible AFP distribution.
 
-## Requirements
+    cd Resource_Identity_Isabelle_v2.0.0
+    bash verify.sh
+    bash build.sh --clean
 
-- Isabelle2026
-- Nominal2 from the Archive of Formal Proofs (AFP), compatible with Isabelle2026
-  (with its AFP dependencies registered in Isabelle)
+See the build instructions for Isabelle and AFP configuration.
 
-The exact AFP revision used for the recorded build has not been recorded.
+## Previous versions
 
-## Build
-
-With Isabelle and the compatible AFP installation configured, run from
-the repository root:
-
-```bash
-isabelle build -v -o threads=2 -o parallel_proofs=0 -D . Resource_Identity
-```
-
-The session ROOT sets `quick_and_dirty = false`.
-For interactive inspection, open `RI_Root_Full_Abstraction.thy` in Isabelle/jEdit.
-
-To verify the integrity of the 560 local theory files and ROOT:
-
-```bash
-sha256sum -c SHA256SUMS
-```
-
-## Verification
-
-All 560 local theory files in the `Resource_Identity` session were
-successfully built using Isabelle2026 on 3 December 2026 (JST), including
-`RI_Root_Full_Abstraction`. See [STATUS.md](STATUS.md) and
-[verification/build-v1.1.0.log](verification/build-v1.1.0.log).
-The earlier build record, [verification/build.log](verification/build.log),
-pertains to version 1.0.0.
-
-The machine-checking claim concerns the formal statements and definitions in
-these Isabelle theories; it is not a separate machine verification of the
-paper's prose or every paper-to-formalization correspondence.
-
-## Citation
-
-See [CITATION.cff](CITATION.cff). When citing a particular release, use
-its archived version-specific identifier when available.
+Earlier versions remain available through the GitHub Releases
+and the corresponding Zenodo archives.
 
 ## License
 
-The formalization is distributed under the [BSD 2-Clause License](LICENSE).
+BSD-2-Clause. See LICENSE.
+
+## Scope
+
+This is an independently versioned formal research release.
+The verification claims concern the distributed formal statements.
+No conference acceptance, independent artifact evaluation,
+complete axiom-independence certificate, or complete correspondence
+with a separate evolving manuscript is asserted.

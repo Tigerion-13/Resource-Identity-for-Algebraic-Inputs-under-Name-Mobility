@@ -1,0 +1,41 @@
+path	line	lexical_match (including prose and strings)
+theories/DIM2_D_group/DIM2_Causal_VSync_Checks.thy	96	writeln ("DIM2 B5c1 selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Causal_VSync_Checks.thy	98	else error "DIM2 B5c1 selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_D_Distinct_Checks.thy	417	else error "DIM2 D distinct model transport: oracle audit failed";
+theories/DIM2_D_group/DIM2_D_Transport_Checks.thy	68	writeln ("DIM2 D selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_D_Transport_Checks.thy	70	else error "DIM2 D selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Free_Grade_Checks.thy	55	writeln ("DIM2 C selected-fact oracle audit: 0 oracles; facts=" ^ Int.toString (length dim2_c_facts))
+theories/DIM2_D_group/DIM2_Free_Grade_Checks.thy	56	else error "DIM2 C selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Functional_Substitution_Checks.thy	52	audit of all axioms or all facts in the session.\<close>
+theories/DIM2_D_group/DIM2_Functional_Substitution_Checks.thy	61	writeln ("DIM2 B1c selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Functional_Substitution_Checks.thy	63	else error "DIM2 B1c selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Input_FA_Checks.thy	73	writeln ("DIM2 B3b selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Input_FA_Checks.thy	75	else error "DIM2 B3b selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Labelled_Checks.thy	55	writeln ("DIM2 B4a selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Labelled_Checks.thy	57	else error "DIM2 B4a selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_NWSS_Checks.thy	69	writeln ("DIM2 B5a selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_NWSS_Checks.thy	71	else error "DIM2 B5a selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Nominal_Checks.thy	75	writeln ("DIM2 B4b selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Nominal_Checks.thy	77	else error "DIM2 B4b selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Process_Substitution_Checks.thy	78	writeln ("DIM2 B1b selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Process_Substitution_Checks.thy	80	else error "DIM2 B1b selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Reduction_Checks.thy	86	writeln ("DIM2 B3a selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Reduction_Checks.thy	88	else error "DIM2 B3a selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Resource_Checks.thy	57	writeln ("DIM2 B2 selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Resource_Checks.thy	59	else error "DIM2 B2 selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Root_Completeness_Checks.thy	52	writeln ("DIM2 Root Completeness selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Root_Completeness_Checks.thy	54	else error "DIM2 Root Completeness selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Root_Soundness_Checks.thy	43	writeln ("DIM2 Root Soundness selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Root_Soundness_Checks.thy	45	else error "DIM2 Root Soundness selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Seal_Causal_Checks.thy	52	writeln ("DIM2 B5b selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Seal_Causal_Checks.thy	54	else error "DIM2 B5b selected-fact oracle audit failed";
+theories/DIM2_D_group/DIM2_Static_Checks.thy	31	writeln ("DIM2 selected-fact oracle audit: 0 oracles; facts=" ^
+theories/DIM2_D_group/DIM2_Static_Checks.thy	33	else error "DIM2 selected-fact oracle audit failed";
+theories/DIM2_D_group/RI_Reduction_Exposure.thy	325	relation, no additional reduction axioms.\<close>
+theories/DIM2_D_group/RI_Root_Soundness_Bridge.thy	6	premises of this bridge, not axioms and not yet verified constructors.
+theories/IF10/RI_IF10_Factors.thy	193	else error "IF10 candidate count or oracle dependency";
+verification/diagnostics/axiom_inventory.ML	7	val axioms = Theory.all_axioms_of thy;
+verification/diagnostics/axiom_inventory.ML	32	val unresolved = filter (fn n => is_none (AList.lookup (op =) axioms n)) names;
+verification/diagnostics/axiom_inventory.ML	34	case AList.lookup (op =) axioms n of
+verification/diagnostics/axiom_inventory.ML	46	Syntax.string_of_term ctxt t]) axioms;
+verification/diagnostics/recorded_graph.ML	2	The graph's edges and root oracle counts have the same meaning as in R1.

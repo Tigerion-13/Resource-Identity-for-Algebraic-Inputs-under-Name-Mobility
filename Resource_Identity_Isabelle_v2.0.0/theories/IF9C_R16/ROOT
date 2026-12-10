@@ -1,0 +1,12 @@
+session IF9C_R16 = DIM2_D_group +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_IF9C_R16_Static
+    RI_IF9C_R16_Resource
+    RI_IF9C_R16_Indexed
+    RI_IF9C_R16_Test_Reindex
+    RI_IF9C_R16_Residuals
+    RI_IF9C_R16_Selected_Boundary
+    RI_IF9C_R16_Paper_Interface
+    RI_IF9C_R16_Oracle
+    RI_IF9C_R16_Transport_Oracle

@@ -1,0 +1,16 @@
+[
+  {
+    "directory": "resource-identity-isabelle",
+    "theories": 135,
+    "citation_sha256": "241dc0ea4f501daa4c6ad890e0f32ae078b1d0da8dd614c93d3c30406e571f32",
+    "license_sha256": "a3a22a103807b1226a7b37ec151c62cb43a13d4c14ef7db518257fb22c0fca2e",
+    "root_sha256": "008b4b435137164a1a8723a6504c62dacf1dfb7dc2f68f2771e6c8af924265e4"
+  },
+  {
+    "directory": "RI-release",
+    "theories": 560,
+    "citation_sha256": "511f8ffd50c85cc443fadcc5701ca251622f70dd2f2716be3b75778ccaaf85fd",
+    "license_sha256": "a3a22a103807b1226a7b37ec151c62cb43a13d4c14ef7db518257fb22c0fca2e",
+    "root_sha256": "7a89e3d618a3696c57e22aa0570a327eb7c6109cf9a87ed1d3c6ed7b44d11373"
+  }
+]
