@@ -1,0 +1,5 @@
+# License and dependencies
+
+The original Taiga Sagi BSD 2-Clause notice from v2.0.0 is reproduced unmodified in LICENSE. The previous release recorded the author's confirmation of that license for its project sources and audit scripts. Before publishing v3.0.0, confirm that the same license covers all additional project-authored code and the new release tooling; this prepared distribution does not independently establish the chain of title for the extensions.
+
+Isabelle2026 and AFP (Nominal2 and FinFun) are obtained separately. Consult the actual upstream distribution for its license and notices: https://isabelle.in.tum.de/, https://isa-afp.org/entries/Nominal2.html, https://isa-afp.org/entries/FinFun.html. No AFP source is included in the new active project source tree. The listed hashes identify the 29 files present in the supplied AFP snapshot, not a full AFP commit. The prior public v2 verification ZIP is preserved as historical evidence in the separate evidence package. Its own licensing and provenance notices continue to apply.

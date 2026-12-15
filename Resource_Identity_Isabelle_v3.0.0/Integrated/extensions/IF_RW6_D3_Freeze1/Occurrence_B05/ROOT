@@ -1,0 +1,5 @@
+session RI_RW6_D3_B05 = RI_RW6_D3_B04 +
+  options [document = false, quick_and_dirty = false, parallel_proofs = 0]
+  theories
+    RI_RW6_Occurrence_Typed
+    RI_RW6_Audit_B05

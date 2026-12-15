@@ -1,0 +1,7 @@
+session RI_R6_Completion = RI_EXT6_Boundary +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_R6_Occurrence_Essential
+    RI_R6_Uniform_Completion
+    RI_R6_Selected_Uniform
+    RI_R6_Audit

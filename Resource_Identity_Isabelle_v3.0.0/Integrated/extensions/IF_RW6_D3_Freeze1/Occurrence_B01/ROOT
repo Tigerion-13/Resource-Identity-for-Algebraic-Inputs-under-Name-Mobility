@@ -1,0 +1,5 @@
+session RI_RW6_D3_B01 = RI_RW6_D2_Sharing +
+  options [document = false, quick_and_dirty = false, parallel_proofs = 0]
+  theories
+    RI_RW6_Occurrence_Foundation
+    RI_RW6_Audit_B01

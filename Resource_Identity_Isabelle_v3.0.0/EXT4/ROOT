@@ -1,0 +1,5 @@
+session RI_EXT4_Preservation = RI_EXT3_Resources +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_EXT4_Essential RI_EXT4_Uniform RI_EXT4_Typed_Preservation
+    RI_EXT4_Audit

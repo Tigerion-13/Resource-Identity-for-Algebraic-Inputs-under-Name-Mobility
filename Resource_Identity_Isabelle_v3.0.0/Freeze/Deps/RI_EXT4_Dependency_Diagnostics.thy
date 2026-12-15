@@ -1,0 +1,49 @@
+theory RI_EXT4_Dependency_Diagnostics
+  imports "RI_EXT4_Preservation.RI_EXT4_Typed_Preservation"
+begin
+
+declare [[show_types = true]]
+
+thm ri_ext_forwarding_dimension
+thm_deps ri_ext_forwarding_dimension
+thm_oracles ri_ext_forwarding_dimension
+
+thm ri_ext_forwarding_reduction
+thm_deps ri_ext_forwarding_reduction
+thm_oracles ri_ext_forwarding_reduction
+
+thm ri_ext_acquisition_enabling
+thm_deps ri_ext_acquisition_enabling
+thm_oracles ri_ext_acquisition_enabling
+
+thm ri_ext_selected_vsync
+thm_deps ri_ext_selected_vsync
+thm_oracles ri_ext_selected_vsync
+
+thm ext_thin_exact_iff
+thm_deps ext_thin_exact_iff
+thm_oracles ext_thin_exact_iff
+
+thm ext_section_factor
+thm_deps ext_section_factor
+thm_oracles ext_section_factor
+
+thm ri_ext_uniform_preservation
+thm_deps ri_ext_uniform_preservation
+thm_oracles ri_ext_uniform_preservation
+
+thm ri_ext_every_section_preserves
+thm_deps ri_ext_every_section_preserves
+thm_oracles ri_ext_every_section_preserves
+
+thm ri_ext_typed_uniform_preservation
+thm_deps ri_ext_typed_uniform_preservation
+thm_oracles ri_ext_typed_uniform_preservation
+
+thm ri_ext_typed_every_section
+thm_deps ri_ext_typed_every_section
+thm_oracles ri_ext_typed_every_section
+
+ML \<open> writeln "EXT4_DEPENDENCY_DIAGNOSTICS_COMPLETE" \<close>
+
+end

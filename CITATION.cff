@@ -6,14 +6,15 @@ authors:
   - family-names: Sagi
     given-names: Taiga
     affiliation: "Graduate School of Informatics, Nagoya University, Japan"
-version: "2.0.0"
+version: "3.0.0"
 repository-code: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility"
 license: BSD-2-Clause
 abstract: >-
   Isabelle/HOL formalization of resource identity for algebraic inputs under
   name mobility, covering occurrence and interface-sharing disciplines,
   finite one-shot separation, operational adequacy, finite input full
-  abstraction, and root weak labelled full abstraction.
+  abstraction, and root weak labelled full abstraction, with separately scoped resource
+  structure extensions through R11 and the arrow-level R15-F1 development.
 keywords:
   - Isabelle/HOL
   - process calculi

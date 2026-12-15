@@ -1,0 +1,2684 @@
+[
+  {
+    "name": "RI_Integer_Test_Data.ri_typed_input_finite_separation",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Integer_Test_Data.thy",
+    "line": 21,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Test_Reindex.ri_if9c_typed_separation_infinite_index",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Test_Reindex.thy",
+    "line": 230,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_One_Shot_Adequacy.ri_one_shot_adequacy",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_One_Shot_Adequacy.thy",
+    "line": 109,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Input_Full_Abstraction.ri_finite_input_full_abstraction",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Input_Full_Abstraction.thy",
+    "line": 145,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Soundness_Complete.ri_root_soundness_complete",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_Soundness_Complete.thy",
+    "line": 8,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Full_Abstraction.ri_root_completeness_complete",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_Full_Abstraction.thy",
+    "line": 65,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_Full_Abstraction.ri_root_full_abstraction",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_Full_Abstraction.thy",
+    "line": 78,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_paper_root_full_abstraction",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 72,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if8_root_context_closure",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 40,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_Pack_Candidate.ri_pack_empty_sc",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Pack_Candidate.thy",
+    "line": 117,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_subject_reduction",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 81,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_lemma2",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 95,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Resource.ri_if8_mobility_induced_resource_identification",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Resource.thy",
+    "line": 84,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_Demand_Completion.ri_lts_demand_full_exists",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Demand_Completion.thy",
+    "line": 663,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_boundary",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 120,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_representatives",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 117,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_greatest",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 116,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_NWSS_Composition.ri_nwss_equiv_trans",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_NWSS_Composition.thy",
+    "line": 286,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_paper_finite_separation",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 121,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_if9c_r16_full_carrier",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 126,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "DIM2_Abstract_Grade.ri_grade_bij",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Abstract_Grade.thy",
+    "line": 22,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Abstract_Grade.ri_dim_mul_comm",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Abstract_Grade.thy",
+    "line": 55,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_abstract_grade_action",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Grade_Instances.thy",
+    "line": 52,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_abstract_grade_support",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Grade_Instances.thy",
+    "line": 54,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_free_extension_unique_on",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Group.thy",
+    "line": 93,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_bij",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Group.thy",
+    "line": 142,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_mul",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Group.thy",
+    "line": 153,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_to_grade_inv",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Group.thy",
+    "line": 155,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Group.dim2_empty_carrier_iso",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Group.thy",
+    "line": 232,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Grade_Instances.dim2_empty_kind_all",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Grade_Instances.thy",
+    "line": 49,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Resource_Checks.dim2_empty_finite_separation",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Resource_Checks.thy",
+    "line": 30,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Input_FA_Checks.dim2_empty_input_fa",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Input_FA_Checks.thy",
+    "line": 50,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Root_Completeness_Checks.dim2_empty_root_full_abstraction_explicit",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Root_Completeness_Checks.thy",
+    "line": 36,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_typed_separation",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Grade_Checks.thy",
+    "line": 35,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_input_fa",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Grade_Checks.thy",
+    "line": 9,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_Free_Grade_Checks.dim2_free_root_fa",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_Free_Grade_Checks.thy",
+    "line": 24,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Family_Transport.dim2_d_vector_nwss_equiv_transport",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Family_Transport.thy",
+    "line": 118,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_proc_wf_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 143,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_proc_subst_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 153,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_red_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 179,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_lts_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 191,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_weak_equiv_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 218,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_nwss_equiv_iff",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 231,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "DIM2_D_Distinct_Checks.dim2_dx_legacy_root_full_abstraction",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/DIM2_D_Distinct_Checks.thy",
+    "line": 256,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_pres_iso_self_tests",
+    "path": "Integrated/base/IF10-R3/IF10/session/RI_IF10_Factors.thy",
+    "line": 10,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_supply_matching_transport",
+    "path": "Integrated/base/IF10-R3/IF10/session/RI_IF10_Factors.thy",
+    "line": 60,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_vin_match_alpha_factored",
+    "path": "Integrated/base/IF10-R3/IF10/session/RI_IF10_Factors.thy",
+    "line": 85,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_IF10_Factors.ri_if10_supplied_star_match",
+    "path": "Integrated/base/IF10-R3/IF10/session/RI_IF10_Factors.thy",
+    "line": 148,
+    "session": "IF10"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_input_dimension",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 7,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_aggregate_dimension",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 9,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_resource_grade",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 10,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_same_fibre_grade",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 16,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_pull_payload",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 24,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_aggregate_mobility_dimension",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 42,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_var_grade",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 50,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_forwarding_dimension",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 59,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_forwarding_chain",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 75,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_EXT1_Dimension.ri_ext_forwarding_reduction",
+    "path": "EXT1/RI_EXT1_Dimension.thy",
+    "line": 95,
+    "session": "RI_EXT1_Dimension"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Fresh.d6s2_fresh_copy",
+    "path": "EXT2/Fresh/RI_RW6_D6_S2_Fresh.thy",
+    "line": 8,
+    "session": "RI_RW6_D6_S2_Fresh"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Fresh.d6s2_fresh_copy_typed",
+    "path": "EXT2/Fresh/RI_RW6_D6_S2_Fresh.thy",
+    "line": 41,
+    "session": "RI_RW6_D6_S2_Fresh"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Fresh.d6s2_name_pair",
+    "path": "EXT2/Fresh/RI_RW6_D6_S2_Fresh.thy",
+    "line": 61,
+    "session": "RI_RW6_D6_S2_Fresh"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Fresh.d6s2_perm_graph",
+    "path": "EXT2/Fresh/RI_RW6_D6_S2_Fresh.thy",
+    "line": 68,
+    "session": "RI_RW6_D6_S2_Fresh"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Fresh.d6s2_name_comp",
+    "path": "EXT2/Fresh/RI_RW6_D6_S2_Fresh.thy",
+    "line": 88,
+    "session": "RI_RW6_D6_S2_Fresh"
+  },
+  {
+    "name": "RI_Handle_Worlds.ri_finite_fresh_chart_names",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Handle_Worlds.thy",
+    "line": 122,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Semantic_Demand_Orbit.ri_chart_align_finite",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Semantic_Demand_Orbit.thy",
+    "line": 186,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Guard_Transport.ri_typed_map_perm",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Guard_Transport.thy",
+    "line": 218,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Substitution_Composition_Properties.ri_proc_subst_perm_result",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Substitution_Composition_Properties.thy",
+    "line": 469,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Substitution_Composition_Properties.ri_proc_subst_comp",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Substitution_Composition_Properties.thy",
+    "line": 124,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Discharge.d6s2_discharge_pair",
+    "path": "EXT2/Discharge/RI_RW6_D6_S2_Discharge.thy",
+    "line": 9,
+    "session": "RI_RW6_D6_S2_Discharge"
+  },
+  {
+    "name": "RI_Root_Head_Inversion.ri_root_nwss_name_discharge",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_Head_Inversion.thy",
+    "line": 225,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Process_Substitution_Typing.ri_proc_subst_total",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Process_Substitution_Typing.thy",
+    "line": 445,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Substitution_Properties.ri_proc_subst_agree",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Substitution_Properties.thy",
+    "line": 142,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_NWSS.ri_root_nwss_typed",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_NWSS.thy",
+    "line": 90,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Root.d6s2_root_transport_exists",
+    "path": "EXT2/Root/RI_RW6_D6_S2_Root.thy",
+    "line": 4,
+    "session": "RI_RW6_D6_S2_Root"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Root.d6s2_root_transport",
+    "path": "EXT2/Root/RI_RW6_D6_S2_Root.thy",
+    "line": 117,
+    "session": "RI_RW6_D6_S2_Root"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Root.ri_paper_ewbc_name_substitution",
+    "path": "EXT2/Root/RI_RW6_D6_S2_Root.thy",
+    "line": 136,
+    "session": "RI_RW6_D6_S2_Root"
+  },
+  {
+    "name": "RI_RW6_D6_S2_Root.d6s2_ewbc_name_substitution_exists",
+    "path": "EXT2/Root/RI_RW6_D6_S2_Root.thy",
+    "line": 153,
+    "session": "RI_RW6_D6_S2_Root"
+  },
+  {
+    "name": "RI_IF9C_R16_Paper_Interface.ri_paper_root_full_abstraction",
+    "path": "Integrated/base/R5/IF9C_R16_Reconciliation/session/RI_IF9C_R16_Paper_Interface.thy",
+    "line": 71,
+    "session": "IF9C_R16"
+  },
+  {
+    "name": "RI_Root_Finite_Promotion.ri_root_nwss_name_perm",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_Finite_Promotion.thy",
+    "line": 98,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Root_NWSS.ri_root_nwss_ext",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Root_NWSS.thy",
+    "line": 170,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Substitution_Composition_Properties.ri_proc_subst_extension_id",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Substitution_Composition_Properties.thy",
+    "line": 607,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_Substitution_Properties.ri_proc_subst_unique",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_Substitution_Properties.thy",
+    "line": 1044,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_NWSS_Greatest.ri_nwss_equiv_is_nwss",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_NWSS_Greatest.thy",
+    "line": 88,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_NWSS_Greatest.ri_nwss_equiv_greatest",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_NWSS_Greatest.thy",
+    "line": 93,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_NWSS_Greatest.ri_nwss_union_closed",
+    "path": "Integrated/base/R16/DIM2_D_group_R16/RI_NWSS_Greatest.thy",
+    "line": 47,
+    "session": "DIM2_D_group"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_fibre_finite",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 14,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_match_fibre_card",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 17,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_fibre_insert",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 30,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_match_from_card",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 36,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_enabled_iff_fibre_card",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 83,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_at",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 111,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_inj",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 115,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_image",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 128,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_normalize",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 131,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_exists",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 135,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_finite_functions",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 149,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_sections_finite",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 177,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_contains_iff",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 183,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_thin_match",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 232,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_thin_characterization",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 271,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_thin_residual",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 344,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_thin_exact_iff",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 350,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_thin_omitted_card",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 393,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_compose",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 434,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_section_factor",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 442,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_sections_insert_bij",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 505,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Finite_Matching.ext_sections_card",
+    "path": "EXT3/RI_EXT3_Finite_Matching.thy",
+    "line": 551,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ext_enabled_quotient",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 4,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_acquisition_enabling",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 44,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_enabled_mobility",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 50,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_occ_resources",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 63,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_occ_move",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 81,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_occ_transport",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 90,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_occ_aggregate",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 99,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_sharing_demand",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 111,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_sharing_thinnings",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 169,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_section_payload",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 198,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ext_packet_relabel_adm",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 231,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ext_match_payload",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 236,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ext_packet_selected",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 242,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_selected_vsync",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 273,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT3_Resource_Transport.ri_ext_flat_vsync_from_counts",
+    "path": "EXT3/RI_EXT3_Resource_Transport.thy",
+    "line": 299,
+    "session": "RI_EXT3_Resources"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_thinned_aggregate",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 8,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_literal_payload",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 29,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_literal_eval",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 35,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_typed_fixed_payload",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 41,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_poly_preserves_typed",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 80,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_literal_reflects",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 88,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_typed_fixed_section",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 144,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_typed_uniform_preservation",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 174,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ri_ext_typed_every_section",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 219,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ext_inj_refinement",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 284,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Typed_Preservation.ext_singleton_refinement",
+    "path": "EXT4/RI_EXT4_Typed_Preservation.thy",
+    "line": 295,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_term_product_vars",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 48,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_terms_vars",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 68,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_coeff_vars",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 114,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_essential_subset",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 123,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_essential_finite",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 126,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_essential_poly_eq",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 128,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_essential_zero",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 131,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_monomial_eval_cong",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 133,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_eval_essential_cong",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 138,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_reindex_fixes_essential",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 166,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_fixed_section_iff",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 182,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Essential.ext_essential_semantic_dependency",
+    "path": "EXT4/RI_EXT4_Essential.thy",
+    "line": 205,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ext_uniform_grid_iff",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 8,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ext_poly_section_exists_iff",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 50,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ext_grid_fixed_section",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 60,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ri_ext_uniform_preservation",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 66,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ext_all_sections_element",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 85,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_EXT4_Uniform.ri_ext_every_section_preserves",
+    "path": "EXT4/RI_EXT4_Uniform.thy",
+    "line": 128,
+    "session": "RI_EXT4_Preservation"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_names_Leaf",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 8,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_names_Add",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 11,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_names_Mul",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 13,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_names_Neg",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 15,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_rename_identity",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 17,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_rename_composition",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 21,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_rename_agreement",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 27,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_names_image",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 35,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_roles_image",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 41,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_occ_resources",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 48,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_occ_resource_poly",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 64,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_occ_resource_incidence",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 74,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_sharing_carrier_image",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 92,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_name_poly_rename",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 96,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_role_iso_rename",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 106,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_iso_rename",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 135,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Action.d6_iso_names",
+    "path": "EXT5/Action/RI_RW6_D6_Ren_Action.thy",
+    "line": 164,
+    "session": "RI_RW6_D6_Ren_Action"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_iso_refl",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 26,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_iso_sym",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 29,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_iso_trans",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 33,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_class_self",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 37,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_class_eq",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 39,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_act_class",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 66,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_act_closed",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 89,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_act_identity",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 94,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_act_composition",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 98,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_finite_change_id",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 102,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_finite_change_comp",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 105,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_finite_change_update",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 115,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_fresh_name",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 124,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_support_names",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 137,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_support_least",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 154,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_support_exact_iff",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 177,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_exact_support",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 210,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_relevance",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 215,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Support.d6_sharing_zero_support",
+    "path": "EXT5/Support/RI_RW6_D6_Ren_Support.thy",
+    "line": 219,
+    "session": "RI_RW6_D6_Ren_Support"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_obs_class_bridge",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 17,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_class_eq",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 35,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_act_restricted",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 51,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_act_class",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 73,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_ewbc_rename",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 91,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_observational_naturality",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 111,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_act_id",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 125,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_typed_act_comp",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 132,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_unit_context_dom",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 156,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_unit_typable",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 159,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_unit_equiv_iso",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 225,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_unit_obs_class",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 261,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_RW6_D6_Ren_Bridge.d6_unit_observational_relevance",
+    "path": "EXT5/Bridge/RI_RW6_D6_Ren_Bridge.thy",
+    "line": 265,
+    "session": "RI_RW6_D6_Ren_Bridge"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_name_poly_normalization",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 9,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_occ_iso_sharing_iso",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 19,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_collapse_class",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 65,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_collapse_surjective",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 91,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_collapse_equivariant",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 118,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Collapse.ri_ext_collapse_support",
+    "path": "EXT5/Collapse/RI_EXT5_Collapse.thy",
+    "line": 127,
+    "session": "RI_EXT5_Collapse"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_names_nonempty",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 8,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_occ_card_iso",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 17,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_occ_card_bound",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 27,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_occ_rank_class",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 38,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_occ_rank_act",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 51,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_occ_rank_bound",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 60,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_zero_names",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 76,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_zero_eval_base",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 79,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_large_zero",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 82,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_zero_rename",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 120,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_nonempty_has_member",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 139,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_finite_collapse",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 153,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_large_zero_collapse",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 185,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_no_sharing_rank",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 205,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_no_reverse_map",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 359,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Obstruction.ri_ext_no_equivariant_section",
+    "path": "EXT5/Obstruction/RI_EXT5_Obstruction.thy",
+    "line": 378,
+    "session": "RI_EXT5_Obstruction"
+  },
+  {
+    "name": "RI_EXT5_Finite_Names.ri_ext_finite_restrict",
+    "path": "EXT5/Free/RI_EXT5_Finite_Names.thy",
+    "line": 7,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Finite_Names.ri_ext_finite_label_injection",
+    "path": "EXT5/Free/RI_EXT5_Finite_Names.thy",
+    "line": 16,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Finite_Names.ri_ext_swap_perm",
+    "path": "EXT5/Free/RI_EXT5_Finite_Names.thy",
+    "line": 40,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Finite_Names.ri_ext_perm_extend",
+    "path": "EXT5/Free/RI_EXT5_Finite_Names.thy",
+    "line": 54,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_role_labels_all",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 10,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_role_labels",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 89,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_linear_bij",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 95,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_linear_iso",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 100,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_linear_rename",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 126,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_linearize",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 145,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Linear.ri_ext_linear_representation_unique",
+    "path": "EXT5/Free/RI_EXT5_Linear.thy",
+    "line": 196,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_class_self",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 40,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_class_eq",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 43,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_lift_class",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 71,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_respects",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 83,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_rel_left",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 108,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_act_class",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 139,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_spaceI",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 152,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_spaceE",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 160,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_closed",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 176,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_agreement",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 186,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_identity",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 206,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_composition",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 215,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_unit_perm",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 225,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Quotient.ri_ext_free_rank_class",
+    "path": "EXT5/Free/RI_EXT5_Free_Quotient.thy",
+    "line": 246,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_spaceI",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 7,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_spaceE",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 12,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_generated",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 22,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_perm_closed",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 30,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_perm_support_iff",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 44,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_support_finite",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 88,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_support_fixed",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 96,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_lin_support_card",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 107,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_occ_free_sound",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 127,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_occ_free_complete",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 147,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_free_to_occ_class",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 181,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_free_to_occ_bij",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 190,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Occurrence.ri_ext_free_to_occ_equivariant",
+    "path": "EXT5/Free/RI_EXT5_Free_Occurrence.thy",
+    "line": 235,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Universal.ri_ext_finite_update",
+    "path": "EXT5/Free/RI_EXT5_Free_Universal.thy",
+    "line": 4,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT5_Free_Universal.ri_ext_support_transfer",
+    "path": "EXT5/Free/RI_EXT5_Free_Universal.thy",
+    "line": 18,
+    "session": "RI_EXT5_Free"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_external_mem",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 15,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_partition",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 19,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_section_external",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 24,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_selected_transport",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 41,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_retained_internal",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 89,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ext6_unused_pool",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 94,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Selected.ri_ext6_mobility_selected",
+    "path": "EXT6/RI_EXT6_Selected.thy",
+    "line": 110,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_prefer",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 7,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_external_bounds",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 53,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_minimum_attained",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 84,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_maximum_attained",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 95,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_arity_bounds",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 108,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_fibre_spectrum",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 125,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_sum_rectangle",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 147,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_weighted_sections",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 173,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_weight_fibre",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 240,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_weight_section",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 267,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_generating_evaluation",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 295,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_eval_power_expr",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 315,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_eval_sum_expr",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 321,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_eval_product_expr",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 327,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Spectrum.ext6_generating_polynomial",
+    "path": "EXT6/RI_EXT6_Spectrum.thy",
+    "line": 333,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_literal_eval",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 19,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_literal_grid_eval",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 32,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_fixed_external_iff",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 56,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_finite_external_iff",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 88,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ri_ext6_conditional_uniform",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 146,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ri_ext6_conditional_quantifiers",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 161,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_specialize_literals",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 175,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_specialize_external_vars",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 193,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Conditional.ext6_conditional_essential_necessary",
+    "path": "EXT6/RI_EXT6_Conditional.thy",
+    "line": 199,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ext6_provider_list_agree",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 8,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_selected_packet",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 28,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ext6_demand_domain",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 65,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_selected_partial_step",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 88,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_empty_demand_impossible",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 150,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_selected_internal_step",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 163,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_completion",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 225,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT6_Operational.ri_ext6_typed_conditional",
+    "path": "EXT6/RI_EXT6_Operational.thy",
+    "line": 227,
+    "session": "RI_EXT6_Boundary"
+  },
+  {
+    "name": "RI_EXT4_Paper_Interface.ri_ext_paper_dimension",
+    "path": "Audit/RI_EXT4_Paper_Interface.thy",
+    "line": 7,
+    "session": "RI_EXT4_Paper_Interface"
+  },
+  {
+    "name": "RI_EXT4_Paper_Interface.ri_ext_paper_mobility",
+    "path": "Audit/RI_EXT4_Paper_Interface.thy",
+    "line": 9,
+    "session": "RI_EXT4_Paper_Interface"
+  },
+  {
+    "name": "RI_EXT4_Paper_Interface.ri_ext_paper_enabling",
+    "path": "Audit/RI_EXT4_Paper_Interface.thy",
+    "line": 10,
+    "session": "RI_EXT4_Paper_Interface"
+  },
+  {
+    "name": "RI_EXT4_Paper_Interface.ri_ext_paper_transport",
+    "path": "Audit/RI_EXT4_Paper_Interface.thy",
+    "line": 11,
+    "session": "RI_EXT4_Paper_Interface"
+  },
+  {
+    "name": "RI_EXT4_Paper_Interface.ri_ext_paper_preservation",
+    "path": "Audit/RI_EXT4_Paper_Interface.thy",
+    "line": 13,
+    "session": "RI_EXT4_Paper_Interface"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_reindex",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 12,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_value",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 53,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_binary_left",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 64,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_binary",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 98,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_neg",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 134,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_prefix",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 150,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_occ_binary",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 163,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_occ_probe_all",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 190,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_occ_probe",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 258,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.r6_probe_essential",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 263,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.ri_r6_occurrence_roles_essential",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 279,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Occurrence_Essential.ri_r6_occurrence_resources_essential",
+    "path": "R6/RI_R6_Occurrence_Essential.thy",
+    "line": 291,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Uniform_Completion.r6_canonical_step_graph",
+    "path": "R6/RI_R6_Uniform_Completion.thy",
+    "line": 9,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Uniform_Completion.r6_fixed_partial_graph",
+    "path": "R6/RI_R6_Uniform_Completion.thy",
+    "line": 40,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Uniform_Completion.r6_canonical_complete_graph",
+    "path": "R6/RI_R6_Uniform_Completion.thy",
+    "line": 88,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Uniform_Completion.ri_r6_boundary_uniform",
+    "path": "R6/RI_R6_Uniform_Completion.thy",
+    "line": 112,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Uniform_Completion.ri_r6_boundary_uniform_external",
+    "path": "R6/RI_R6_Uniform_Completion.thy",
+    "line": 183,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R6_Selected_Uniform.ri_r6_selected_uniform",
+    "path": "R6/RI_R6_Selected_Uniform.thy",
+    "line": 10,
+    "session": "RI_R6_Completion"
+  },
+  {
+    "name": "RI_R11_Alias.r11_kernel_factor",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 16,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.r11_rename_factor",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 27,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_monotone",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 36,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_kernel_iff",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 48,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_inclusions",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 63,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_algebra_alias_monotone",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 69,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.r11_alias_rep_mem",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 88,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.r11_alias_rep_kernel",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 102,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_typed_realization",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 144,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_upward_closed",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 170,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_zero_pad",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 186,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_occ_never",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 194,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_alias_no_least",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 207,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Alias.ri_r11_typed_alias_monotone",
+    "path": "R11/RI_R11_Alias.thy",
+    "line": 278,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_factor_at",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 22,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_factor_unique",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 34,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_kernel_compatible",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 141,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_discrete_compatible",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 164,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_compatible_sandwich",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 181,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_class_eq",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 211,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_class_incidence",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 242,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_at",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 251,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_onto",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 294,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_incidence",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 315,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_poly",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 324,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_comp",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 331,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_refinement_injective_iff",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 341,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_discrete_mu",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 380,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_sharing_mu",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 385,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_extremal_presentations",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 390,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Compatible.r11_compatible_relabel",
+    "path": "R11/RI_R11_Compatible.thy",
+    "line": 417,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_enabled_coarsen",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 35,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_enabled_reflect_injective",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 50,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_fibre_image",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 79,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_coarsening_fibre_card",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 104,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_noninjective_card",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 116,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_self_enabled",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 125,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_no_match_smaller",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 128,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_strict_coarsening_witness",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 139,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_partition_enabling",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 148,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_partition_fibre_card",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 161,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_partition_strict",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 174,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_collapse_resource_at",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 190,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_collapse_resource_onto",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 199,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_collapse_resource_inc",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 211,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_collapse_resource_inj_iff",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 219,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_enabled_occ_sharing",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 248,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_executability_separation",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 254,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_mobility_separation",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 285,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_zero_packet_adm",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 293,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_typed_separation",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 308,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.r11_occ_moved_fibre",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 343,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Executability.ri_r11_sharing_moved_demand",
+    "path": "R11/RI_R11_Executability.thy",
+    "line": 349,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_mobility_identification",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 5,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_occ_sharing_identification",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 7,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_occ_sharing_inclusion",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 8,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_sharing_poly_inclusion",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 9,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.r11_occ_iso_card",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 14,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_occ_sharing_strict",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 27,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_sharing_poly_strict",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 44,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_hierarchy",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 55,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_typed_inclusions",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 73,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_typed_strict_witnesses",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 82,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Hierarchy.ri_r11_unit_hierarchy",
+    "path": "R11/RI_R11_Hierarchy.thy",
+    "line": 109,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matchings_finite",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 30,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matching_normalize",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 57,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matching_nonempty",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 79,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_card_disjoint_union",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 94,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_card_pairs",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 112,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matchings_insert_bij",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 130,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matching_insert_count",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 301,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_falling_zero",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 325,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_fibre_delete",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 345,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_fibre_insert_card",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 371,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_matching_count_on",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 383,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.ri_r11_ambient_matching_count",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 491,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.ri_r11_sharing_ambient_count",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 497,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.r11_fibre_union",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 522,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.ri_r11_occ_moved_demand",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 526,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.ri_r11_moved_sharing_count",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 559,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Matching_Count.ri_r11_moved_occurrence_count",
+    "path": "R11/RI_R11_Matching_Count.thy",
+    "line": 566,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.r11_morphism_id",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 42,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.r11_morphism_comp",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 46,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.r11_morphism_cong",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 71,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.r11_reflection_unit",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 93,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.r11_reflection_factor",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 97,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_reflection_universal",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 153,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_reflection_arrow",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 178,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_generated_canonical",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 206,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_reflection_generated",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 223,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_generated_base_change",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 244,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_base_change_comparison",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 259,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_base_change_naturality",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 271,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_comparison_bij_iff",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 289,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_comparison_iso_iff",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 304,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_comparison_inverse",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 328,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R11_Reflection.ri_r11_reflection_sharing",
+    "path": "R11/RI_R11_Reflection.thy",
+    "line": 388,
+    "session": "RI_R11_Resource_Identity"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_norm_on",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 13,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_norm_off",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 17,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_norm_eq_iff",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 21,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_norm_idem",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 37,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_generated_vars",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 51,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_norm",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 55,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_morphism",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 65,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_fixed",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 69,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_morphism_image",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 73,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_into",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 77,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_identity",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 87,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_hom_comp",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 92,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_comp_left_identity",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 104,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_comp_right_identity",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 117,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_comp_assoc",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 126,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_generated_hom_identity",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 137,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Arrows.r15_generated_hom_comp",
+    "path": "R15/F1/RI_R15_F1_Arrows.thy",
+    "line": 142,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_reflect_generated",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 7,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_unit_hom",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 12,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_reflect_hom",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 17,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_unit_natural",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 31,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_reflection_unique_normalized",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 46,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_inverted_iff_image",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 113,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_unit_inverted",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 173,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_reflect_comp",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 184,
+    "session": "RI_R15_F1"
+  },
+  {
+    "name": "RI_R15_F1_Reflection.r15_local_unit_inverse",
+    "path": "R15/F1/RI_R15_F1_Reflection.thy",
+    "line": 197,
+    "session": "RI_R15_F1"
+  }
+]

@@ -1,0 +1,11 @@
+session RI_R11_Resource_Identity = RI_R6_Completion +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  sessions RI_EXT5_Collapse RI_RW6_D6_Ren_Bridge
+  theories
+    RI_R11_Hierarchy
+    RI_R11_Compatible
+    RI_R11_Executability
+    RI_R11_Matching_Count
+    RI_R11_Alias
+    RI_R11_Reflection
+    RI_R11_Audit

@@ -1,0 +1,15 @@
+{
+  "package_inventory": "PASS",
+  "AFP_listed_bytes": "29/29",
+  "build_shell_syntax": "PASS",
+  "plan_modes_core_all_diagnostics": "PASS",
+  "missing_Isabelle_fail_closed": "PASS",
+  "historical_selected_log_comparison": "PASS (17 historical detailed logs, not a new run)",
+  "negative_oracle_record_test": "PASS (changed historical copy rejected)",
+  "source_file_changes": 0,
+  "isabelle_kernel_execution": "AUTHOR_REPLAY_PASS; NOT_RUN_IN_ASSEMBLY_ENVIRONMENT",
+  "full_release_replay": "PASS_DEFAULT_45_PROJECT_SESSIONS_AUTHOR_RUN",
+  "raw_replay_reconciliation": "PASS",
+  "selected_audit_recheck": "PASS",
+  "optional_diagnostics": "NOT_REPLAYED"
+}

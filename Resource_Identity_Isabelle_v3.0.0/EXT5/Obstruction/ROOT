@@ -1,0 +1,3 @@
+session RI_EXT5_Obstruction = RI_EXT5_Collapse +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories RI_EXT5_Obstruction RI_EXT5_Obstruction_Audit

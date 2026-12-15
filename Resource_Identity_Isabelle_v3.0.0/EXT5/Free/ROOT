@@ -1,0 +1,10 @@
+session RI_EXT5_Free = RI_EXT5_Obstruction +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_EXT5_Finite_Names
+    RI_EXT5_Linear
+    RI_EXT5_Free_Quotient
+    RI_EXT5_Free_Occurrence
+    RI_EXT5_Nonfree
+    RI_EXT5_Free_Universal
+    RI_EXT5_Free_Audit

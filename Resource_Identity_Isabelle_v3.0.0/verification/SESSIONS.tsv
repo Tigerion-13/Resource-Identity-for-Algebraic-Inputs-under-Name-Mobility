@@ -1,0 +1,48 @@
+session	scope	parent	additional_sessions	root	registered_theories
+DIM2_D_group	core	Nominal2	HOL-Computational_Algebra	Integrated/base/R16/DIM2_D_group_R16/ROOT	239
+IF9C_R16	core	DIM2_D_group		Integrated/base/R5/IF9C_R16_Reconciliation/session/ROOT	9
+IF10	core	IF9C_R16		Integrated/base/IF10-R3/IF10/session/ROOT	1
+RI_RW6_D2_Preflight	extension	IF9C_R16		Integrated/extensions/IF_RW6_D3_Freeze1/Preflight/ROOT	1
+RI_RW6_D2_Sharing	extension	IF9C_R16		Integrated/extensions/IF_RW6_D3_Freeze1/Sharing/ROOT	1
+RI_RW6_D2_Audit_Sharing	extension	RI_RW6_D2_Sharing		Integrated/extensions/IF_RW6_D3_Freeze1/Audit_Sharing/ROOT	1
+RI_RW6_D3_B01	extension	RI_RW6_D2_Sharing		Integrated/extensions/IF_RW6_D3_Freeze1/Occurrence_B01/ROOT	2
+RI_RW6_D3_B02	extension	RI_RW6_D3_B01		Integrated/extensions/IF_RW6_D3_Freeze1/Occurrence_B02/ROOT	2
+RI_RW6_D3_B03	extension	RI_RW6_D3_B02		Integrated/extensions/IF_RW6_D3_Freeze1/Occurrence_B03/ROOT	2
+RI_RW6_D3_B04	extension	RI_RW6_D3_B03		Integrated/extensions/IF_RW6_D3_Freeze1/Occurrence_B04/ROOT	2
+RI_RW6_D3_B05	extension	RI_RW6_D3_B04		Integrated/extensions/IF_RW6_D3_Freeze1/Occurrence_B05/ROOT	2
+RI_RW6_D4_Flatten	extension	RI_RW6_D3_B05		Integrated/extensions/IF_RW6_D4_Freeze1_RC1/Flatten/ROOT	2
+RI_RW6_D4_Align	extension	RI_RW6_D4_Flatten		Integrated/extensions/IF_RW6_D4_Freeze1_RC1/Align/ROOT	2
+RI_RW6_D4_Factors	extension	RI_RW6_D4_Align		Integrated/extensions/IF_RW6_D4_Freeze1_RC1/Factors/ROOT	2
+RI_RW6_D4_Signs	extension	RI_RW6_D4_Factors		Integrated/extensions/IF_RW6_D4_Freeze1_RC1/Signs/ROOT	2
+RI_RW6_D4_Induction	extension	RI_RW6_D4_Signs		Integrated/extensions/IF_RW6_D4_Freeze1_RC1/Induction/ROOT	2
+RI_RW6_D5_Matching	extension	RI_RW6_D4_Induction		Integrated/extensions/IF_RW6_D5_A1_Freeze1_RC1/Matching/ROOT	2
+RI_RW6_D5_Ordering	extension	RI_RW6_D5_Matching		Integrated/extensions/IF_RW6_D5_A2_Draft/Ordering/ROOT	2
+RI_RW6_D5_Root	extension	RI_RW6_D5_Ordering		Integrated/extensions/IF_RW6_D5_A2_Draft/Root/ROOT	2
+RI_RW6_D5_Coordinates	extension	RI_RW6_D5_Root		Integrated/extensions/IF_RW6_D5_A3_Draft/Coordinates/ROOT	2
+RI_RW6_D5_Coefficients	extension	RI_RW6_D5_Coordinates		Integrated/extensions/IF_RW6_D5_A3_Draft/Coefficients/ROOT	2
+RI_RW6_D5_Transport	extension	RI_RW6_D5_Coefficients		Integrated/extensions/IF_RW6_D5_A4_Draft/Transport/ROOT	2
+RI_RW6_D5_Local	extension	RI_RW6_D5_Transport		Integrated/extensions/IF_RW6_D5_A4_Draft/Local/ROOT	2
+RI_RW6_D5_Chain	extension	RI_RW6_D5_Local		Integrated/extensions/IF_RW6_D5_A5_Draft/Chain/ROOT	2
+RI_RW6_D5_Assembly	extension	RI_RW6_D5_Chain		Integrated/extensions/IF_RW6_D5_A5_Draft/Assembly/ROOT	2
+RI_RW6_D5_Descent	extension	RI_RW6_D5_Assembly		Integrated/extensions/IF_RW6_D5_A6_Draft/Descent/ROOT	2
+RI_RW6_D5_Completeness	extension	RI_RW6_D5_Descent		Integrated/extensions/IF_RW6_D5_A6_Draft/Completeness/ROOT	2
+RI_RW6_D5_T2	extension	RI_RW6_D5_Completeness		Integrated/extensions/IF_RW6_D5_T2_Draft/T2/ROOT	2
+RI_EXT1_Dimension	extension	RI_RW6_D5_T2		EXT1/ROOT	2
+RI_RW6_D6_S2_Fresh	extension	RI_RW6_D5_T2		EXT2/Fresh/ROOT	2
+RI_RW6_D6_S2_Discharge	extension	RI_RW6_D6_S2_Fresh		EXT2/Discharge/ROOT	2
+RI_RW6_D6_S2_Root	extension	RI_RW6_D6_S2_Discharge		EXT2/Root/ROOT	2
+RI_EXT3_Resources	extension	RI_EXT1_Dimension		EXT3/ROOT	3
+RI_EXT4_Preservation	extension	RI_EXT3_Resources		EXT4/ROOT	4
+RI_EXT4_Paper_Interface	extension	RI_EXT4_Preservation	RI_RW6_D6_S2_Root	Audit/ROOT	1
+RI_RW6_D6_Ren_Action	extension	RI_RW6_D5_T2		EXT5/Action/ROOT	2
+RI_RW6_D6_Ren_Support	extension	RI_RW6_D6_Ren_Action		EXT5/Support/ROOT	2
+RI_RW6_D6_Ren_Bridge	extension	RI_RW6_D6_Ren_Support		EXT5/Bridge/ROOT	2
+RI_EXT4_Dependency_Diagnostics	optional-diagnostic	RI_EXT4_Preservation		Freeze/Deps/ROOT	1
+RI_EXT4_Axiom_Diagnostics	optional-diagnostic	RI_EXT4_Preservation		Freeze/Axioms/ROOT	1
+RI_EXT5_Collapse	extension	RI_RW6_D6_Ren_Support		EXT5/Collapse/ROOT	2
+RI_EXT5_Obstruction	extension	RI_EXT5_Collapse		EXT5/Obstruction/ROOT	2
+RI_EXT5_Free	extension	RI_EXT5_Obstruction		EXT5/Free/ROOT	7
+RI_EXT6_Boundary	extension	RI_EXT4_Preservation		EXT6/ROOT	5
+RI_R6_Completion	extension	RI_EXT6_Boundary		R6/ROOT	4
+RI_R11_Resource_Identity	extension	RI_R6_Completion	RI_EXT5_Collapse,RI_RW6_D6_Ren_Bridge	R11/ROOT	7
+RI_R15_F1	extension	RI_R11_Resource_Identity		R15/F1/ROOT	3

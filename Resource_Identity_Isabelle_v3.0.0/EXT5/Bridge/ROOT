@@ -1,0 +1,5 @@
+session RI_RW6_D6_Ren_Bridge = RI_RW6_D6_Ren_Support +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_RW6_D6_Ren_Bridge
+    RI_RW6_D6_Audit_Bridge

@@ -1,0 +1,5 @@
+session RI_RW6_D5_T2 = RI_RW6_D5_Completeness +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_RW6_D5_T2
+    RI_RW6_D5_Audit_T2

@@ -1,0 +1,68 @@
+{
+  "release": "3.0.0",
+  "state": "AUTHOR_CLEAN_REPLAY_ACCEPTED_SOURCE_BOUND",
+  "sessions": 47,
+  "default_sessions": 45,
+  "optional_diagnostic_sessions": 2,
+  "registered_theories": 350,
+  "source_and_root_files": 408,
+  "core_registered_theories": 249,
+  "core_v2_matched_files": 252,
+  "historical_evidence_files_matched": 93,
+  "historical_execution_manifests": {
+    "EXT": [
+      1141,
+      1142
+    ],
+    "R6": [
+      1157,
+      1157
+    ],
+    "R11": [
+      1178,
+      1178
+    ],
+    "R15_F1": [
+      5,
+      5
+    ]
+  },
+  "ext_metadata_difference": "Freeze/Final/STATUS.json (not a build input)",
+  "selected_oracle_records": {
+    "EXT_roots": 258,
+    "EXT_aliases": 31,
+    "EXT_inherited": 18,
+    "R6": 18,
+    "R11": 110,
+    "R15_F1": 26
+  },
+  "core_historical_roots": 151,
+  "AFP_file_fingerprints": 29,
+  "local_import_edges": 493,
+  "static_import_review_rows": [],
+  "lexical_screen_hits": [],
+  "isabelle_replayed_here": false,
+  "full_axiom_independence_certified": false,
+  "license_confirmation_for_additions_pending": true,
+  "excluded_theories": 209,
+  "r6_r11_registered_ledger_exact_match": true,
+  "r15_f1_statement_premise_oracle_inventory_complete": true,
+  "selected_registration_counts": {
+    "EXT": 37,
+    "R6": 1,
+    "R11": 14,
+    "R15_F1": 6
+  },
+  "source_files_changed": 0,
+  "build_replay_status": "AUTHOR_CLEAN_BUILD_AND_SELECTED_AUDIT_PASS",
+  "publication_status": "PREPARED_PENDING_AUTHOR_LICENSE_AND_METADATA_CONFIRMATION",
+  "replay_run": "run.FlWDJIOu",
+  "replay_date": "2026-12-15",
+  "replayed_sessions": 45,
+  "replayed_registered_theories": 348,
+  "optional_diagnostics_replayed": false,
+  "replay_archive_sha256": "1ec107dd85fe6b54cdf2432375d6b9bd262f9c8ae6e0b7975d5eabf6391e1ab5",
+  "rc1_source_zip_sha256": "bc6dfab5bef016e621e5e2e0c93f8b7379ac7dccf305132df8a8c5c18a3a4d8d",
+  "author_replay_before_after_manifest_match": true,
+  "author_replay_audit_rechecked": true
+}

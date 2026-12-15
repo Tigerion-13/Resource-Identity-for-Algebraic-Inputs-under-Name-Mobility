@@ -1,0 +1,8 @@
+session RI_EXT6_Boundary = RI_EXT4_Preservation +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_EXT6_Selected
+    RI_EXT6_Spectrum
+    RI_EXT6_Conditional
+    RI_EXT6_Operational
+    RI_EXT6_Audit

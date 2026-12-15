@@ -1,65 +1,13 @@
-# Resource Identity for Algebraic Inputs under Name Mobility
+# Resource Identity for Algebraic Inputs under Name Mobility: An Isabelle/HOL Formalization
 
-**Isabelle/HOL Formalization — Version 2.0.0**
+**v3.0.0 — source-bound author clean replay accepted**
 
-Taiga Sagi
+Taiga Sagi · Graduate School of Informatics, Nagoya University, Japan
 
-## Overview
+The v2 core is preserved; extensions through R11-Freeze1 and scoped R15-F1 are included. The author clean replay of 15 December 2026 passed all 45 default sessions (348 registered theories) and selected audit comparisons. The two optional diagnostic sessions were not replayed. See [Resource_Identity_Isabelle_v3.0.0/README.md](Resource_Identity_Isabelle_v3.0.0/README.md) for build and theorem entry points.
 
-This repository contains a machine-checked formalization
-of resource identity for algebraic inputs under name mobility.
+- [Source archive](release-assets/Resource_Identity_Isabelle_v3.0.0.zip)
+- [Verification evidence](release-assets/Resource_Identity_Isabelle_v3.0.0_Verification_Evidence.zip)
+- [Release checksums](release-assets/RELEASE_SHA256SUMS.txt)
 
-The development establishes:
-
-- Finite separation (Theorem 1).
-- Finite-input full abstraction (Theorem 2).
-- Whole-process root full abstraction (Theorem 3).
-- Abstract abelian dimension algebra.
-- Free abelian and trivial-group instances.
-- Full-carrier transport between legacy and generalized semantics.
-
-Version 2.0.0 contains 249 theories in three Isabelle sessions.
-The mathematical sources were successfully clean-built
-by the author using Isabelle2026 on 10 December 2026.
-
-## Documentation
-
-- [Formalization overview](Resource_Identity_Isabelle_v2.0.0/README.md)
-- [Build instructions](Resource_Identity_Isabelle_v2.0.0/BUILD.md)
-- [Theorem index](Resource_Identity_Isabelle_v2.0.0/THEOREM_INDEX.md)
-- [Verification and limitations](Resource_Identity_Isabelle_v2.0.0/VERIFICATION.md)
-- [Changelog](Resource_Identity_Isabelle_v2.0.0/CHANGELOG.md)
-- [Isabelle theories](Resource_Identity_Isabelle_v2.0.0/theories/)
-
-## Downloads
-
-- [Source distribution](release-assets/Resource_Identity_Isabelle_v2.0.0.zip)
-- [Verification evidence](release-assets/Resource_Identity_Isabelle_v2.0.0_Verification_Evidence.zip)
-- [SHA-256 checksums](release-assets/RELEASE_SHA256SUMS.txt)
-
-## Quick start
-
-Install Isabelle2026 and a compatible AFP distribution.
-
-    cd Resource_Identity_Isabelle_v2.0.0
-    bash verify.sh
-    bash build.sh --clean
-
-See the build instructions for Isabelle and AFP configuration.
-
-## Previous versions
-
-Earlier versions remain available through the GitHub Releases
-and the corresponding Zenodo archives.
-
-## License
-
-BSD-2-Clause. See LICENSE.
-
-## Scope
-
-This is an independently versioned formal research release.
-The verification claims concern the distributed formal statements.
-No conference acceptance, independent artifact evaluation,
-complete axiom-independence certificate, or complete correspondence
-with a separate evolving manuscript is asserted.
+Prepared for publication, pending author confirmation of extension/evidence license coverage and publication metadata. This snapshot is not a published Git tag or Zenodo record. The previous v2 DOI is https://doi.org/10.5281/zenodo.25027976; the actual v3 DOI is not yet assigned. No claim of conference acceptance, full axiom independence or complete paper correspondence is made.

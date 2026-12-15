@@ -1,0 +1,5 @@
+session RI_RW6_D4_Flatten = RI_RW6_D3_B05 +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_RW6_D4_Flatten
+    RI_RW6_D4_Audit_Flatten

@@ -1,0 +1,3 @@
+session RI_RW6_D2_Audit_Sharing = RI_RW6_D2_Sharing +
+  options [document = false, quick_and_dirty = false]
+  theories RI_RW6_Audit_Sharing

@@ -1,0 +1,5 @@
+session RI_EXT3_Resources = RI_EXT1_Dimension +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories
+    RI_EXT3_Finite_Matching RI_EXT3_Resource_Transport
+    RI_EXT3_Audit

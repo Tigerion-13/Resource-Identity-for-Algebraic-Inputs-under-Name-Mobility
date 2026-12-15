@@ -1,0 +1,4 @@
+session RI_EXT4_Paper_Interface = RI_EXT4_Preservation +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  sessions RI_RW6_D6_S2_Root
+  theories RI_EXT4_Paper_Interface

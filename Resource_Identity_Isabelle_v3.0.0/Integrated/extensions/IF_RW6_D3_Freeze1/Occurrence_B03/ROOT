@@ -1,0 +1,5 @@
+session RI_RW6_D3_B03 = RI_RW6_D3_B02 +
+  options [document = false, quick_and_dirty = false, parallel_proofs = 0]
+  theories
+    RI_RW6_Occurrence_Graph
+    RI_RW6_Audit_B03

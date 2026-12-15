@@ -1,0 +1,3 @@
+session RI_EXT4_Dependency_Diagnostics = RI_EXT4_Preservation +
+  options [document = false, quick_and_dirty = false, threads = 2, parallel_proofs = 0]
+  theories RI_EXT4_Dependency_Diagnostics
