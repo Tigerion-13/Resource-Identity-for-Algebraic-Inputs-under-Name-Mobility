@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the corresponding archived release."
+title: "Resource Identity for Algebraic Inputs under Name Mobility: An Isabelle/HOL Formalization"
+type: software
+authors:
+  - family-names: Sagi
+    given-names: Taiga
+    affiliation: "Graduate School of Informatics, Nagoya University, Japan"
+version: "3.0.1"
+repository-code: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility"
+url: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility/releases/tag/v3.0.1"
+license: BSD-2-Clause
+abstract: >-
+  In distributed concurrent systems, the structure of an arithmetic
+  computation may be fixed in advance, while the communication interfaces from
+  which its operands are acquired are determined dynamically. Under interface
+  sharing, name mobility can change acquisition requirements rather than
+  merely communication interfaces. This Isabelle/HOL formalization represents
+  acquisition requirements and arithmetic computation uniformly through
+  resource presentations. It establishes finite separation and input and
+  whole-process full abstraction for occurrence and interface-sharing
+  disciplines, and develops algebraic characterizations, typed substitution,
+  value preservation, nominal structure, finite matching, compatible
+  quotients, alias profiles, and universal collapse with arrow-level
+  reflection. Version 3.0.1 revises documentation and metadata without
+  changing mathematical sources or executable verification tools.
+keywords:
+  - Isabelle/HOL
+  - process calculi
+  - resource identity
+  - name mobility
+  - nominal techniques
+  - full abstraction
+  - algebraic inputs
+  - resource-sensitive computation
+  - behavioural equivalence
+  - algebraic semantics
+  - formal verification

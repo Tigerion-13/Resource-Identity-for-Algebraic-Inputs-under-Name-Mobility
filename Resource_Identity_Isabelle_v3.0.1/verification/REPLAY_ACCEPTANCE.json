@@ -1,7 +1,6 @@
 {
   "release": "3.0.0",
   "technical_status": "AUTHOR_CLEAN_REPLAY_ACCEPTED_SOURCE_BOUND",
-  "publication_status": "PREPARED_PENDING_AUTHOR_LICENSE_AND_METADATA_CONFIRMATION",
   "run": "run.FlWDJIOu",
   "date": "2026-12-15",
   "isabelle": "Isabelle2026",
@@ -80,7 +79,6 @@
     "Author replay, independently reconciled logs; no new Isabelle execution in assembly environment.",
     "Only the 45 default project sessions were cleaned and rebuilt; 2 optional diagnostics and all upstream prerequisite heaps were not freshly replayed.",
     "Scoped audit, not full transitive axiom independence, conservativity or paper correspondence.",
-    "Source and executable build/audit tools unchanged in final distribution; metadata and package checksums updated after the RC1 run.",
-    "Additional code and evidence license and publication metadata require author confirmation. No DOI assigned or upload performed."
+    "Source and executable build/audit tools unchanged in final distribution; metadata and package checksums updated after the RC1 run."
   ]
 }

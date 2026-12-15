@@ -6,15 +6,24 @@ authors:
   - family-names: Sagi
     given-names: Taiga
     affiliation: "Graduate School of Informatics, Nagoya University, Japan"
-version: "3.0.0"
+version: "3.0.1"
 repository-code: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility"
+url: "https://github.com/Tigerion-13/Resource-Identity-for-Algebraic-Inputs-under-Name-Mobility/releases/tag/v3.0.1"
 license: BSD-2-Clause
 abstract: >-
-  Isabelle/HOL formalization of resource identity for algebraic inputs under
-  name mobility, covering occurrence and interface-sharing disciplines,
-  finite one-shot separation, operational adequacy, finite input full
-  abstraction, and root weak labelled full abstraction, with separately scoped resource
-  structure extensions through R11 and the arrow-level R15-F1 development.
+  In distributed concurrent systems, the structure of an arithmetic
+  computation may be fixed in advance, while the communication interfaces from
+  which its operands are acquired are determined dynamically. Under interface
+  sharing, name mobility can change acquisition requirements rather than
+  merely communication interfaces. This Isabelle/HOL formalization represents
+  acquisition requirements and arithmetic computation uniformly through
+  resource presentations. It establishes finite separation and input and
+  whole-process full abstraction for occurrence and interface-sharing
+  disciplines, and develops algebraic characterizations, typed substitution,
+  value preservation, nominal structure, finite matching, compatible
+  quotients, alias profiles, and universal collapse with arrow-level
+  reflection. Version 3.0.1 revises documentation and metadata without
+  changing mathematical sources or executable verification tools.
 keywords:
   - Isabelle/HOL
   - process calculi
@@ -22,3 +31,8 @@ keywords:
   - name mobility
   - nominal techniques
   - full abstraction
+  - algebraic inputs
+  - resource-sensitive computation
+  - behavioural equivalence
+  - algebraic semantics
+  - formal verification

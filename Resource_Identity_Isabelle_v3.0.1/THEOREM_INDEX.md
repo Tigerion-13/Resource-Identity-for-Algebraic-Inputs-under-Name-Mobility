@@ -21,6 +21,31 @@ The source statements are authoritative. This is a source-located index; multi-f
 | sharing characterization | `RI_RW6_Sharing.rw6_input_equiv_sh_iff_names_poly` | [RI_RW6_Sharing:327](Integrated/extensions/IF_RW6_D3_Freeze1/Sharing/RI_RW6_Sharing.thy#L327) |
 | occurrence characterization | `RI_RW6_D5_T2.ri_paper_occurrence_equational_characterization` | [RI_RW6_D5_T2:9](Integrated/extensions/IF_RW6_D5_T2_Draft/T2/RI_RW6_D5_T2.thy#L9) |
 
+## Selected extended results
+
+The following bindings are entry points, not replacements for the hypotheses of the statements.
+
+| Result | Isabelle binding | Source |
+|---|---|---|
+| Typed process substitution | `RI_RW6_D6_S2_Root.ri_paper_ewbc_name_substitution` | [RI_RW6_D6_S2_Root:136](EXT2/Root/RI_RW6_D6_S2_Root.thy#L136) |
+| Finite matching criterion | `RI_EXT3_Finite_Matching.ext_enabled_iff_fibre_card` | [RI_EXT3_Finite_Matching:84](EXT3/RI_EXT3_Finite_Matching.thy#L84) |
+| Uniform typed value preservation | `RI_EXT4_Typed_Preservation.ri_ext_typed_uniform_preservation` | [RI_EXT4_Typed_Preservation:174](EXT4/RI_EXT4_Typed_Preservation.thy#L174) |
+| Preservation for every representative choice | `RI_EXT4_Typed_Preservation.ri_ext_typed_every_section` | [RI_EXT4_Typed_Preservation:221](EXT4/RI_EXT4_Typed_Preservation.thy#L221) |
+| Exact nominal support | `RI_RW6_D6_Ren_Support.d6_exact_support` | [RI_RW6_D6_Ren_Support:211](EXT5/Support/RI_RW6_D6_Ren_Support.thy#L211) |
+| No equivariant section of collapse | `RI_EXT5_Obstruction.ri_ext_no_equivariant_section` | [RI_EXT5_Obstruction:379](EXT5/Obstruction/RI_EXT5_Obstruction.thy#L379) |
+| Free occurrence representation | `RI_EXT5_Free_Occurrence.ri_ext_free_to_occ_bij` | [RI_EXT5_Free_Occurrence:191](EXT5/Free/RI_EXT5_Free_Occurrence.thy#L191) |
+| Boundary generating polynomial | `RI_EXT6_Spectrum.ext6_generating_polynomial` | [RI_EXT6_Spectrum:334](EXT6/RI_EXT6_Spectrum.thy#L334) |
+| Uniform external boundary completion | `RI_R6_Uniform_Completion.ri_r6_boundary_uniform_external` | [RI_R6_Uniform_Completion:183](R6/RI_R6_Uniform_Completion.thy#L183) |
+| Strict presentation hierarchy | `RI_R11_Hierarchy.ri_r11_hierarchy` | [RI_R11_Hierarchy:56](R11/RI_R11_Hierarchy.thy#L56) |
+| Strict unit-grade contextual hierarchy | `RI_R11_Hierarchy.ri_r11_unit_hierarchy` | [RI_R11_Hierarchy:110](R11/RI_R11_Hierarchy.thy#L110) |
+| Matching enumeration | `RI_R11_Matching_Count.ri_r11_ambient_matching_count` | [RI_R11_Matching_Count:492](R11/RI_R11_Matching_Count.thy#L492) |
+| Compatible quotient enabling | `RI_R11_Executability.ri_r11_partition_enabling` | [RI_R11_Executability:149](R11/RI_R11_Executability.thy#L149) |
+| Alias kernel characterization | `RI_R11_Alias.ri_r11_alias_kernel_iff` | [RI_R11_Alias:49](R11/RI_R11_Alias.thy#L49) |
+| Alias profile without a least member | `RI_R11_Alias.ri_r11_alias_no_least` | [RI_R11_Alias:207](R11/RI_R11_Alias.thy#L207) |
+| Universal factorization | `RI_R11_Reflection.ri_r11_reflection_universal` | [RI_R11_Reflection:154](R11/RI_R11_Reflection.thy#L154) |
+| Naturality of the reflection unit | `RI_R15_F1_Reflection.r15_unit_natural` | [RI_R15_F1_Reflection:32](R15/F1/RI_R15_F1_Reflection.thy#L32) |
+| Invertibility after reflection | `RI_R15_F1_Reflection.r15_inverted_iff_image` | [RI_R15_F1_Reflection:114](R15/F1/RI_R15_F1_Reflection.thy#L114) |
+
 ## Additional development
 
 | Session | Main entry point |
@@ -70,4 +95,4 @@ The source statements are authoritative. This is a source-located index; multi-f
 | `RI_R11_Resource_Identity` | [RI_R11_Hierarchy](R11/RI_R11_Hierarchy.thy) |
 | `RI_R15_F1` | [RI_R15_F1_Arrows](R15/F1/RI_R15_F1_Arrows.thy) |
 
-See [the machine-readable theorem index](verification/THEOREM_INDEX.tsv), [session registry](verification/SESSIONS.tsv), and [original anchors](verification/ORIGINAL_ANCHORS.tsv). The evidence archive gives exact historical pretty-printed statements, including facts not individually indexed here.
+See [the machine-readable theorem index](verification/THEOREM_INDEX.tsv), [session registry](verification/SESSIONS.tsv), and [original anchors](verification/ORIGINAL_ANCHORS.tsv). The verification evidence includes the integrated replay logs and historical statement inventories; the complete historical archive remains available at v3.0.0.
